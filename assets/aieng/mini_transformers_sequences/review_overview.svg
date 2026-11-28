@@ -33,7 +33,7 @@
 
 <rect x="18" y="385" width="850" height="360" rx="10" class="card"/><circle cx="48" cy="415" r="19" fill="#173A63"/><text x="48" y="421" text-anchor="middle" fill="white" font-family="Arial" font-weight="700" font-size="17">3</text><text x="82" y="421" class="h">MEAN ABSOLUTE ERROR: TRANSFORMER VS HGB</text>
 <text x="90" y="500" class="h2">1 month</text><rect x="220" y="477" width="290" height="22" fill="#D5E3EF"/><rect x="220" y="507" width="273" height="22" fill="#173A63"/><text x="525" y="495" class="sm">HGB 16.905</text><text x="508" y="525" class="sm">Transformer 15.914</text>
-<text x="90" y="585" class="h2">6 month</text><rect x="220" y="562" width="352" height="22" fill="#D5E3EF"/><rect x="220" y="592" width="337" height="22" fill="#173A63"/><text x="588" y="580" class="sm">HGB 20.537</text><text x="573" y="610" class="sm">Transformer 19.699</text>
+<text x="90" y="585" class="h2">6 month</text><rect x="220" y="562" width="352" height="22" fill="#D5E3EF"/><rect x="220" y="592" width="337" height="22" fill="#173A63"/><text x="588" y="580" class="sm">HGB 20.537</text><text x="573" y="610" class="sm">Transformer 19.691</text>
 <text x="90" y="670" class="h2">12 month</text><rect x="220" y="647" width="411" height="22" fill="#D5E3EF"/><rect x="220" y="677" width="415" height="22" fill="#B94B55"/><text x="647" y="665" class="sm">HGB 23.973</text><text x="651" y="695" class="sm">Transformer 24.206</text>
 
 <rect x="890" y="385" width="490" height="360" rx="10" class="card"/><circle cx="920" cy="415" r="19" fill="#173A63"/><text x="920" y="421" text-anchor="middle" fill="white" font-family="Arial" font-weight="700" font-size="17">4</text><text x="954" y="421" class="h">INTERPRETATION</text>

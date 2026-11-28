@@ -539,7 +539,7 @@
 
     <section id="summary" aria-labelledby="research-profile-heading">
       <div class="eyebrow-rule"><h2 id="research-profile-heading">Research Profile</h2></div>
-      <p class="research-profile-body">My research examines how data provenance, model information and evaluation design affect the conclusions drawn from machine learning. In 2 arXiv preprints, I investigate knowledge-tracing rankings under matched learner-history conditions and the association between early assessment submission and later course outcomes. My other studies examine probability calibration, temporal evaluation, retrieval and classroom discourse. I use education as a setting for questions about reliable prediction, uncertainty and the limits of inference. My background in informatics, engineering education and learning systems informs these questions.</p>
+      <p class="research-profile-body">My research examines how data provenance, model information and evaluation design affect the conclusions drawn from machine learning. My 2 arXiv preprints investigate knowledge-tracing rankings under matched learner-history conditions and the association between early assessment submission and later course outcomes. My other studies examine probability calibration, temporal evaluation, retrieval and classroom discourse. I use education as a setting for questions about reliable prediction, uncertainty and the limits of inference. My training in informatics and experience in engineering education and learning systems inform these questions.</p>
       <div class="research-profile-links" aria-label="Curriculum vitae">
         <a href="assets/cv/Devis_Wawan_Saputra_Academic_CV.pdf">Academic CV <span class="research-profile-link-detail">(PDF)</span></a>
         <a href="assets/cv/Devis_Wawan_Saputra_Working_CV.pdf">Professional CV <span class="research-profile-link-detail">(PDF)</span></a>
@@ -570,8 +570,8 @@
           <div class="featured-research-top"><span class="featured-research-domain">Learner modeling</span><span class="featured-research-status">arXiv preprint · 2026</span></div>
           <h3>Knowledge Tracing</h3>
           <p class="featured-research-subtitle">ASSISTments 2009 and 2015</p>
-          <p class="featured-research-summary">Tests how source corrections and matched learner history affect model rankings.</p>
-          <div class="featured-research-evidence"><strong>817 / 4,148</strong><span>learner sequences differed across 2009 source versions</span></div>
+          <p class="featured-research-summary">Audits source corrections in ASSISTments 2009 and compares model rankings at matched history lengths in ASSISTments 2015.</p>
+          <div class="featured-research-evidence"><strong>0.173885 vs 0.175140</strong><span>Brier score, order-aware logistic regression vs GRU, up to 20 prior events; 20,592 common test responses</span></div>
           <div class="featured-research-links"><a href="aieducation.html#knowledge_tracing_benchmark" aria-label="View Knowledge Tracing study details">Study details <span aria-hidden="true">↗</span></a><a href="https://github.com/devissaputra/knowledge_tracing_benchmark" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/abs/2611.32489" target="_blank" rel="noopener noreferrer">arXiv</a></div>
         </article>
         <article class="featured-research-card featured-research-teal">
@@ -579,8 +579,16 @@
           <h3>Early Assessment</h3>
           <p class="featured-research-subtitle">OULAD day-30 landmark</p>
           <p class="featured-research-summary">Estimates an adjusted association using a day-30 landmark and weighting diagnostics; residual imbalance limits causal interpretation.</p>
-          <div class="featured-research-evidence"><strong>1,820</strong><span>learners in the analytic cohort</span></div>
+          <div class="featured-research-evidence"><strong>0.3861</strong><span>Adjusted Pass/Distinction rate difference; 1,820 learners; observational, not causal</span></div>
           <div class="featured-research-links"><a href="aieducation.html#causal_learning_analytics" aria-label="View Early Assessment study details">Study details <span aria-hidden="true">↗</span></a><a href="https://github.com/devissaputra/causal_learning_analytics" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/abs/2611.27005" target="_blank" rel="noopener noreferrer">arXiv</a></div>
+        </article>
+        <article class="featured-research-card featured-research-blue">
+          <div class="featured-research-top"><span class="featured-research-domain">Machine learning evaluation</span><span class="featured-research-status">Empirical study</span></div>
+          <h3>Probability Calibration</h3>
+          <p class="featured-research-subtitle">UCI Bank Marketing · 5 stratified holdouts</p>
+          <p class="featured-research-summary">Compares uncalibrated, sigmoid and isotonic logistic regression; calibration improves probability quality without a material gain in ROC-AUC.</p>
+          <div class="featured-research-evidence"><strong>0.0720 → 0.0693</strong><span>Mean Brier score, uncalibrated vs isotonic; 45,211 records</span></div>
+          <div class="featured-research-links"><a href="aiengineering.html#classification_calibration">Study details</a><a href="https://github.com/devissaputra/classification_calibration" target="_blank" rel="noopener noreferrer">Code</a><a href="https://github.com/devissaputra/classification_calibration/blob/main/paper/results.md" target="_blank" rel="noopener noreferrer">Results</a></div>
         </article>
         <article class="featured-research-card featured-research-rose">
           <div class="featured-research-top"><span class="featured-research-domain">Educational NLP</span><span class="featured-research-status">Empirical benchmark</span></div>

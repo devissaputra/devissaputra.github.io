@@ -1710,3 +1710,7 @@ a:focus-visible{outline:2px solid #1455b5!important;outline-offset:3px}
 .content > .portfolio-nav a.portfolio-category.active,.content > .portfolio-nav a.portfolio-category[aria-current="page"]{background:#eaf2fc!important}
 .item-index .study-label,.item-index .study-label:nth-child(n){background:#fff!important;border-color:#d8e1e9!important;color:#34475b!important}
 @media(max-width:750px){.page>main.content{padding:24px 16px 40px!important}.repo-project,.project,.research-card,.system-card{padding:12px!important}.home-page #summary .research-profile-body{font-size:.96rem!important}}
+
+/* Selected research: two readable columns on wide screens, one on mobile. */
+@media(min-width:1000px){.home-page #featured-research .featured-research-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+#featured-research .featured-research-evidence strong{font-size:1rem!important;overflow-wrap:anywhere}
