@@ -1675,3 +1675,38 @@ html, body { background:#FFFFFF !important; }
 /* Preserve the clean, divider-free columns. */
 .page > .sidebar, .page .sidebar { border-right:0 !important; box-shadow:none !important; }
 .page > main.content, .page > .content { border-left:0 !important; box-shadow:none !important; }
+
+/* Academic reading layout: clear hierarchy, readable type, evidence links. */
+:root{--compact-body:.96rem;--compact-title:1.06rem;--compact-meta:.83rem;--compact-section:1.2rem;--compact-hero:1.55rem;--compact-ink:#172536;--compact-muted:#45566a;--compact-line:#d8e1e9;--accent:#1455b5;--accent-deep:#103e85}
+html,body,.page,.page>.sidebar,.page .sidebar{background:#fff!important}
+.page>main.content,.page>.content{background:#f6f9fc!important}
+body{font-size:16px!important;line-height:1.62!important}
+.page{max-width:1120px!important}
+.page>main.content{min-width:0}
+.home-page #summary .research-profile-body{font-size:1rem!important;line-height:1.65!important;max-width:73ch!important}
+.home-page #summary,.home-page #portfolio,.home-page #featured-research,.portfolio-detail section{margin-bottom:26px!important}
+.sidebar .tagline{font-size:.91rem!important;line-height:1.42!important}
+.sidebar nav.toc a,.sidebar .toc a,.sidebar-bottom a{font-size:.89rem!important}
+.sidebar-bottom a,.sidebar-bottom a:visited,.repo-links a,.resource-box a,.featured-research-links a,#summary .research-profile-links a,#publications.publication-archive .citation-links a{color:#1455b5!important}
+a:focus-visible{outline:2px solid #1455b5!important;outline-offset:3px}
+.hero,.portfolio-detail .hero,.repo-project,.project,.research-card,.system-card,#research-bundles .research-bundle,#lnd-research-bundles .research-bundle,#system-engineering .research-bundle,#repositories .repo-project{border-color:#d8e1e9!important;border-left:1px solid #d8e1e9!important;background:#fff!important;box-shadow:none!important;padding:16px 18px!important}
+.repo-copy,.project-copy,.entry p,.entry li,.skill-group p,#research-bundles .repo-copy,#repositories .repo-copy,#lnd-research-bundles .repo-copy,#system-engineering .repo-copy{font-size:.96rem!important;line-height:1.6!important;color:#263746!important}
+.repo-copy p,.project-copy p{margin-bottom:10px!important}
+.repo-visual figcaption,.visual-frame figcaption,#research-bundles .repo-visual figcaption,#repositories .repo-visual figcaption{font-size:.82rem!important;line-height:1.45!important}
+.repo-data-note{font-size:.86rem!important;line-height:1.5!important}
+.repo-evidence,.repo-data-note,.resource-box,.metrics{background:#f4f7fb!important;border-color:#d8e1e9!important;border-left:1px solid #d8e1e9!important}
+.repo-evidence-value,.metrics strong{font-size:1.04rem!important}
+.repo-evidence-label{font-size:.82rem!important}
+.repo-links a,.resource-box a{font-size:.85rem!important;background:#fff!important;border-color:#d8e1e9!important;text-decoration:underline!important;text-underline-offset:3px}
+#featured-research .featured-research-card{border:1px solid #d8e1e9!important;padding:14px 16px!important;box-shadow:none!important}
+.home-page #featured-research .featured-research-grid{grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
+#featured-research .featured-research-summary{font-size:.96rem!important;line-height:1.55!important}
+.home-page #featured-research .featured-research-domain,.home-page #featured-research .featured-research-status,.home-page #featured-research .featured-research-subtitle{font-size:.83rem!important}
+.home-page #featured-research .featured-research-evidence span,.home-page #featured-research .featured-research-links{font-size:.86rem!important}
+#publications.publication-archive .citation-title{font-size:.98rem!important;line-height:1.5!important;color:#172536!important}
+#publications.publication-archive .citation-title.english-work,#publications.publication-archive .citation-title .translation{font-weight:700!important;color:#172536!important}
+#publications.publication-archive .citation-authors,#publications.publication-archive .citation-venue,#publications.publication-archive .citation-links a{font-size:.86rem!important;line-height:1.5!important}
+.content > .portfolio-nav a.portfolio-category,.home-page #portfolio .portfolio-nav a{background:#fff!important;color:#1455b5!important;border-top-color:#d8e1e9!important;font-size:.84rem!important}
+.content > .portfolio-nav a.portfolio-category.active,.content > .portfolio-nav a.portfolio-category[aria-current="page"]{background:#eaf2fc!important}
+.item-index .study-label,.item-index .study-label:nth-child(n){background:#fff!important;border-color:#d8e1e9!important;color:#34475b!important}
+@media(max-width:750px){.page>main.content{padding:24px 16px 40px!important}.repo-project,.project,.research-card,.system-card{padding:12px!important}.home-page #summary .research-profile-body{font-size:.96rem!important}}
