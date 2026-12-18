@@ -3,364 +3,71 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="AI Engineering portfolio of Devis Saputra featuring empirical studies and reproducible work in calibration, anomaly detection, explainability, forecasting, and ML.">
+<title>AI engineering | Devis Wawan Saputra</title>
+<meta name="description" content="Experiments on calibration, temporal evaluation, feature importance and model choice.">
 <link rel="canonical" href="https://devissaputra.github.io/aiengineering.html">
-<meta name="author" content="Devis Saputra">
+<meta name="author" content="Devis Wawan Saputra">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Devis Saputra | AI Engineering">
-<meta property="og:description" content="AI Engineering portfolio of Devis Saputra featuring empirical studies and reproducible work in calibration, anomaly detection, explainability, forecasting, and ML.">
+<meta property="og:title" content="AI engineering | Devis Wawan Saputra">
+<meta property="og:description" content="Experiments on calibration, temporal evaluation, feature importance and model choice.">
 <meta property="og:url" content="https://devissaputra.github.io/aiengineering.html">
 <meta property="og:image" content="https://devissaputra.github.io/assets/ld/Devis.jpg">
-<meta property="og:image:alt" content="Devis Saputra portfolio">
+<meta property="og:image:alt" content="Devis Wawan Saputra portfolio">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Devis Saputra | AI Engineering">
-<meta name="twitter:description" content="AI Engineering portfolio of Devis Saputra featuring empirical studies and reproducible work in calibration, anomaly detection, explainability, forecasting, and ML.">
+<meta name="twitter:title" content="AI engineering | Devis Wawan Saputra">
+<meta name="twitter:description" content="Experiments on calibration, temporal evaluation, feature importance and model choice.">
 <meta name="twitter:image" content="https://devissaputra.github.io/assets/ld/Devis.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232F5D62'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white'%3EDS%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","@id":"https://devissaputra.github.io/#person","name":"Devis Saputra","url":"https://devissaputra.github.io/","jobTitle":"AI in Education Researcher and Learning Systems Specialist","sameAs":["https://www.linkedin.com/in/devissaputra","https://github.com/devissaputra","https://orcid.org/0000-0002-7133-9410","https://scholar.google.com/citations?user=EB5_ZRMAAAAJ"],"knowsAbout":["Learning and Development","Artificial Intelligence in Education","Learning Analytics","AI Engineering","Systems Engineering"]}
-</script>
-<title>Devis Saputra | AI Engineering</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23143960'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white'%3EDS%3C/text%3E%3C/svg%3E">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-<style>
-/* Compact evidence-first doctoral research framing */
-.doctoral-research-framing{max-width:740px;margin:14px 0 18px;padding:12px 16px;border:1px solid #c9d4d0;border-radius:5px;background:transparent}
-.doctoral-research-framing p{margin:0 0 9px;font-size:.88rem;line-height:1.55}
-.doctoral-research-framing p:last-child{margin-bottom:0}
-.doctoral-research-framing strong{font-weight:650}
-
-:root{--paper:#EEF0EF;--paper-raised:#F5F6F5;--ink:#1B2430;--ink-soft:#5B6660;--line:#C9CDC5;--accent:#2F5D62;--accent-soft:#DDE6E4;--accent-deep:#244A4E;--serif:"Source Serif 4",Georgia,serif;--sans:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.58}a{color:var(--accent)}h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.18}
-.page{display:grid;grid-template-columns:280px 1fr;max-width:1320px;margin:0 auto;min-height:100vh}
-.sidebar{padding:46px 32px 38px 40px;position:sticky;top:0;align-self:start;height:100vh;display:flex;flex-direction:column;justify-content:space-between}
-.sidebar-top h1{font-size:1.72rem}.tagline{margin:12px 0 0;color:var(--ink-soft);font-size:.98rem;max-width:22ch}
-nav.toc{margin-top:26px}nav.toc a{display:block;padding:6px 0 6px 12px;margin-left:-12px;border-left:2px solid transparent;color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:600}nav.toc a:hover{border-left-color:var(--accent);color:var(--accent)}
-.sidebar-bottom{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;row-gap:9px;font-size:.84rem;color:var(--ink-soft)}.sidebar-bottom .contact-label{grid-column:1/-1;color:var(--ink);font-weight:600}.sidebar-bottom a{display:flex;align-items:center;gap:7px;color:var(--accent);text-decoration:none;white-space:nowrap}.sidebar-bottom i{width:18px;text-align:center}.sidebar-bottom .scholar{grid-column:1/-1}
-.content{padding:48px 48px 80px 34px;border-left:1px solid var(--line)}section{max-width:940px;margin-bottom:56px}.back-link{display:inline-flex;gap:8px;align-items:center;margin-bottom:25px;color:var(--ink-soft);text-decoration:none;font-size:.9rem}
-.hero{margin-bottom:48px}.kicker{font-size:.78rem;text-transform:uppercase;letter-spacing:.13em;color:var(--accent);font-weight:600;margin-bottom:10px}.hero h2{font-size:clamp(2rem,3.6vw,2.8rem)}.hero .lede{margin:16px 0 0;max-width:820px;font-family:var(--serif);font-size:1.13rem;color:#303B42}
-.portfolio-nav{display:grid;grid-template-columns:repeat(4,1fr);margin-top:28px;border:1px solid #D7DAD5;border-radius:7px;overflow:hidden}.portfolio-nav a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:9px 8px;background:#F2F3F2;color:#222B33;text-decoration:none;text-align:center;font-size:.88rem;font-weight:600;border-right:1px solid #D7DAD5}.portfolio-nav a:last-child{border-right:none}.portfolio-nav a.active{background:var(--accent);color:#fff}
-.eyebrow-rule{display:flex;align-items:center;gap:14px;margin-bottom:18px}.eyebrow-rule h2{font-size:1.45rem}.eyebrow-rule::after{content:"";flex:1;height:1px;background:var(--line)}
-.contact-row{display:flex;flex-wrap:wrap;gap:10px}.contact-row a{padding:8px 13px;border:1px solid var(--line);border-radius:5px;background:var(--paper-raised);color:var(--ink);text-decoration:none}
-footer{max-width:940px;margin-top:54px;padding-top:18px;border-top:1px solid var(--line);color:var(--ink-soft);font-size:.78rem}
-@media(max-width:900px){.page{grid-template-columns:1fr}.sidebar{position:static;height:auto;padding:34px 24px 26px;border-bottom:1px solid var(--line);gap:26px}nav.toc{display:none}.content{padding:34px 24px 58px;border-left:none}}
-@media(max-width:700px){.portfolio-nav{grid-template-columns:1fr}.portfolio-nav a{border-right:none;border-bottom:1px solid #D7DAD5}}
-
-.project-index{display:flex;flex-wrap:wrap;gap:7px;margin-top:22px}
-.project-index a{padding:5px 9px;border:1px solid var(--line);border-radius:5px;background:var(--paper-raised);text-decoration:none;font-size:.78rem;color:#39444A}
-.project-index a:hover,.project-index a:focus-visible{border-color:var(--accent);color:var(--accent)}
-
-
-.portfolio-detail .repo-visual img{aspect-ratio:16/9;height:auto}.repo-copy{line-height:1.65}.repo-links a{min-height:40px}
-
-
-</style>
-<link rel="stylesheet" href="assets/site.css?v=20261108-featured-compact-v11">
-<link rel="stylesheet" href="assets/typography.css?v=20261113-unified-plex-v12">
-<style>.research-navigation{margin:1.25rem 0 2rem;padding:1rem 1.25rem;border:1px solid var(--line);background:var(--paper-raised)}.research-navigation a{display:inline-block;margin:.35rem .9rem .35rem 0}.research-navigation p{margin:.25rem 0 .6rem}</style>
-<link rel="stylesheet" href="assets/scientific-2026.css?v=20261129-research-readability">
+<link rel="stylesheet" href="assets/portfolio.css?v=20261218">
 </head>
-<body class="portfolio-detail">
-<a class="skip-link" href="#main-content">Skip to main content</a>
-<div class="page">
-<aside class="sidebar">
- <div class="sidebar-top">
-  <h1>Devis Saputra</h1>
-  <p class="tagline">Learning Designer | AIEd</p>
-  <nav class="toc" aria-label="AI Engineering page navigation">
-   <a href="index.html">← Main Portfolio</a>
-   <a href="#overview">Overview</a>
-   <a href="#research-bundles">Empirical Studies <i class="fa-brands fa-github" aria-hidden="true"></i></a>
-   <a href="#repositories">Repositories</a>
-  </nav>
- </div>
- <div class="sidebar-bottom" aria-label="Contact links">
-  <div class="contact-label">Links</div>
-  <a href="mailto:devis.saputra@gmail.com"><i class="fa-solid fa-envelope"></i><span>Email</span></a>
-  <a href="https://linkedin.com/in/devissaputra" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i><span>LinkedIn</span></a>
-  <a href="https://www.xing.com/profile/Devis_Saputra" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-xing"></i><span>Xing</span></a>
-  <a href="https://github.com/devissaputra/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i><span>GitHub</span></a>
-  <a href="https://orcid.org/0000-0002-7133-9410" target="_blank" rel="noopener noreferrer"><i class="ai ai-orcid"></i><span>ORCID</span></a>
-  <a class="scholar" href="https://scholar.google.com/citations?user=EB5_ZRMAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar"></i><span>Google Scholar</span></a>
- </div>
-</aside>
-<main class="content" id="main-content">
-<a class="back-link" href="index.html"><i class="fa-solid fa-arrow-left"></i> Back to main portfolio</a>
-
-    <div class="portfolio-nav" aria-label="Portfolio areas">
-        <a href="research.html" class="portfolio-category">Research</a>
-        <a href="learningdevelopment.html" class="portfolio-category">Learning &amp; Development</a>
-        <a href="aiengineering.html" class="portfolio-category active" aria-current="page">AI Engineering</a>
-        <a href="aieducation.html" class="portfolio-category">AI in Education</a>
-        <a href="systemsengineering.html" class="portfolio-category">Systems Engineering</a>
-      </div>
- <section class="hero" id="overview">
-  <h2>AI Engineering</h2>
-  <p class="lede">Machine learning studies of probability calibration, temporal robustness, feature attribution and forecasting. Each study specifies the data, evaluation split, baselines and scope of inference.</p>
-  <div class="item-index empirical-index" aria-label="Empirical studies">
-        <span class="study-label">Probability Calibration</span>
-        <span class="study-label">Anomaly Detection</span>
-        <span class="study-label">Explainable AI</span>
-        <span class="study-label">Transformer Forecasting</span>
-      </div>
- </section>
- <section class="repo-section" id="research-bundles">
-  <div class="eyebrow-rule bundle-heading"><h2>Empirical Studies</h2></div>
-  
-  <article class="repo-project research-bundle" id="classification_calibration">
-  <header class="repo-project-heading"><div class="repo-kicker">Empirical Study · AI Engineering</div>
-    <h3>Probability Calibration on UCI Bank Marketing</h3></header>
-  <div class="repo-project-grid">
-    <div class="repo-visuals">
-      <figure class="repo-visual"><a class="figure-link" href="assets/aieng/classification_calibration/review_overview.svg?v=20260927-aieng-empirical-2" target="_blank" rel="noopener noreferrer" aria-label="Open probability calibration study overview at full size"><img loading="lazy" src="assets/aieng/classification_calibration/review_overview.svg?v=20260927-aieng-empirical-2" alt="Scientific overview of probability calibration on the UCI Bank Marketing dataset, including the study question, repeated holdout design, Brier score comparison and interpretation limits."></a><figcaption>Study design and results</figcaption></figure>
-      <figure class="repo-visual"><a class="figure-link" href="assets/aieng/classification_calibration/review_calculations.svg?v=20260927-aieng-empirical-2" target="_blank" rel="noopener noreferrer" aria-label="Open probability calibration processing pipeline at full size"><img loading="lazy" src="assets/aieng/classification_calibration/review_calculations.svg?v=20260927-aieng-empirical-2" alt="Scientific data processing and evaluation pipeline for UCI Bank Marketing, from source validation and preprocessing through repeated holdouts, probability calibration, metrics and sensitivity checks."></a><figcaption>Data processing and evaluation pipeline</figcaption></figure>
-    </div>
-    <div>
-      <div class="repo-copy">
-        <p>This study evaluates the calibration of predicted probabilities separately from discrimination. It uses 45,211 observations from UCI Bank Marketing, with 16 predictors and an 11.7% positive class. Five fixed stratified 80/20 holdouts compare a prevalence baseline with uncalibrated logistic regression and logistic regression calibrated by sigmoid and isotonic methods. Preprocessing and calibration are fitted inside the training data for each split.</p>
-        <p>Across the five holdouts, isotonic calibration reduces mean Brier score from 0.0720 to 0.0693 and mean ECE-10 to 0.0074, while ROC-AUC remains close to 0.906. The result is therefore a probability-quality improvement rather than a meaningful change in ranking performance. The study also removes call duration in an operational ablation because duration is unavailable before a call; models that include it describe a retrospective prediction task rather than a pre-contact decision setting.</p>
-      </div>
-      <div class="repo-evidence" aria-label="Probability calibration evidence snapshot">
-        <div class="repo-evidence-item"><span class="repo-evidence-value">45,211</span><span class="repo-evidence-label">observations</span></div>
-        <div class="repo-evidence-item"><span class="repo-evidence-value">5</span><span class="repo-evidence-label">fixed holdouts</span></div>
-        <div class="repo-evidence-item"><span class="repo-evidence-value">0.0693</span><span class="repo-evidence-label">isotonic Brier</span></div>
-        <div class="repo-evidence-item"><span class="repo-evidence-value">0.0074</span><span class="repo-evidence-label">isotonic ECE-10</span></div>
-      </div>
-      <div class="repo-data-note"><strong>Data source and provenance:</strong> UCI Bank Marketing, dataset 222, DOI 10.24432/C5K306. The runner retrieves the official archive, validates the exact <code>bank-full.csv</code> SHA-256 and keeps the raw source data outside the repository.</div>
-      <div class="repo-links">
-        <a href="https://github.com/devissaputra/classification_calibration/blob/main/CALCULATIONS.md" target="_blank" rel="noopener noreferrer">Methods &amp; calculations</a>
-        <a href="https://github.com/devissaputra/classification_calibration" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Repository</a>
-        <a href="https://github.com/devissaputra/classification_calibration/blob/main/paper/results.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-chart-line"></i> Results</a>
-        <a href="https://github.com/devissaputra/classification_calibration/blob/main/paper/paper.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pen"></i> Manuscript</a>
-        <a href="https://github.com/devissaputra/classification_calibration/blob/main/DATA.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-database"></i> Data &amp; provenance</a>
-      </div>
-    </div>
-  </div>
-</article>
-<article class="repo-project research-bundle" id="anomaly_detection">
-  <header class="repo-project-heading"><div class="repo-kicker">Empirical Study · AI Engineering</div>
-    <h3>Label-Blind Threshold-Aware Anomaly Detection on NAB</h3></header>
-  <div class="repo-project-grid">
-    <div class="repo-visuals">
-      <figure class="repo-visual"><a class="figure-link" href="assets/aieng/anomaly_detection/review_overview.svg?v=20260927-aieng-empirical-2" target="_blank" rel="noopener noreferrer" aria-label="Open anomaly detection study overview at full size"><img loading="lazy" src="assets/aieng/anomaly_detection/review_overview.svg?v=20260927-aieng-empirical-2" alt="Scientific overview of label-blind anomaly detection on four NAB streams, including chronological calibration and the variation in test false-positive rates under a fixed alert budget."></a><figcaption>Study design and results</figcaption></figure>
-      <figure class="repo-visual"><a class="figure-link" href="assets/aieng/anomaly_detection/review_calculations.svg?v=20260927-aieng-empirical-2" target="_blank" rel="noopener noreferrer" aria-label="Open anomaly detection processing pipeline at full size"><img loading="lazy" src="assets/aieng/anomaly_detection/review_calculations.svg?v=20260927-aieng-empirical-2" alt="Scientific chronological processing pipeline for anomaly detection on NAB, from causal feature construction and label-blind model fitting through threshold calibration, evaluation and robustness checks."></a><figcaption>Data processing and evaluation pipeline</figcaption></figure>
-    </div>
-    <div>
-      <div class="repo-copy">
-        <p>This study tests whether a label-blind anomaly detector can maintain a useful operating point after time moves forward. Four frozen NAB realKnownCause streams are divided chronologically: the first 50% is used for model fitting, the next 20% for threshold calibration and the final 30% for testing. An Isolation Forest using prior-history features is compared with a transparent median and MAD baseline. Benchmark labels are deliberately excluded from model fitting and from selection of the primary operating threshold.</p>
-        <p>At a 5% validation alert budget, the Isolation Forest test false-positive rate varies from 0.0300 on request latency to 0.2338 on ambient temperature, with CPU utilization at 0.1070 and machine temperature at 0.0948. The variation indicates that a fixed validation alert budget does not ensure stable test false-positive rates across these streams. Repeated seeds and history-window checks measure sensitivity on the same four streams and should not be read as independent replications or official NAB leaderboard results.</p>
-      </div>
-      <div class="repo-evidence" aria-label="Anomaly detection evidence snapshot">
-        <div class="repo-evidence-item"><span class="repo-evidence-value">4</span><span class="repo-evidence-label">NAB streams</span></div>
-        <div class="repo-evidence-item"><span class="repo-evidence-value">5%</span><span class="repo-evidence-label">validation alert budget</span></div>
-        <div class="repo-evidence-item"><span class="repo-evidence-value">0.0300</span><span class="repo-evidence-label">lowest test FPR</span></div>
-        <div class="repo-evidence-item"><span class="repo-evidence-value">0.2338</span><span class="repo-evidence-label">highest test FPR</span></div>
-      </div>
-      <div class="repo-data-note"><strong>Data source and provenance:</strong> Numenta Anomaly Benchmark, frozen at revision <code>ea702d75…</code>. The selected streams and annotation file are pinned by SHA-256 so the empirical source cannot change silently.</div>
-      <div class="repo-links">
-        <a href="https://github.com/devissaputra/anomaly_detection/blob/main/CALCULATIONS.md" target="_blank" rel="noopener noreferrer">Methods &amp; calculations</a>
-        <a href="https://github.com/devissaputra/anomaly_detection" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Repository</a>
-        <a href="https://github.com/devissaputra/anomaly_detection/blob/main/paper/results.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-chart-line"></i> Results</a>
-        <a href="https://github.com/devissaputra/anomaly_detection/blob/main/paper/paper.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pen"></i> Manuscript</a>
-        <a href="https://github.com/devissaputra/anomaly_detection/blob/main/DATA.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-database"></i> Data &amp; provenance</a>
-      </div>
-    </div>
-  </div>
-</article>
-<article class="repo-project research-bundle" id="explainable_ai">
-  <header class="repo-project-heading"><div class="repo-kicker">Empirical Study · AI Engineering</div>
-    <h3>Explainable AI: Model Dependence and Feature Governance</h3></header>
-  <div class="repo-project-grid">
-    <div class="repo-visuals">
-      <figure class="repo-visual"><a class="figure-link" href="assets/aieng/explainable_ai/review_overview.svg?v=20260927-aieng-empirical-2" target="_blank" rel="noopener noreferrer" aria-label="Open explainable AI study overview at full size"><img loading="lazy" src="assets/aieng/explainable_ai/review_overview.svg?v=20260927-aieng-empirical-2" alt="Scientific overview of explainability on the UCI Adult benchmark, comparing model families and protected-feature exclusion while separating predictive dependence from fairness and causality claims."></a><figcaption>Study design and results</figcaption></figure>
-      <figure class="repo-visual"><a class="figure-link" href="assets/aieng/explainable_ai/review_calculations.svg?v=20260927-aieng-empirical-2" target="_blank" rel="noopener noreferrer" aria-label="Open explainable AI processing and audit pipeline at full size"><img loading="lazy" src="assets/aieng/explainable_ai/review_calculations.svg?v=20260927-aieng-empirical-2" alt="Scientific processing and audit pipeline for the UCI Adult explainability study, including duplicate-aware grouped splitting, model comparison, permutation importance and subgroup diagnostics."></a><figcaption>Data processing and audit pipeline</figcaption></figure>
-    </div>
-    <div>
-      <div class="repo-copy">
-        <p>This study examines whether a global feature explanation is stable when either the model family or the feature policy changes. It uses 48,842 records from the UCI Adult benchmark and keeps exact duplicate predictor profiles on only one side of the train-test split. Logistic regression and random forest are each evaluated twice: once with all predictors and once with race and sex excluded from the model inputs. Those attributes remain available only for descriptive subgroup auditing.</p>
-        <p>On the primary grouped holdout, random forest ROC-AUC is 0.9174 with all features and 0.9167 after protected-feature exclusion; logistic regression scores 0.9063 and 0.9052. Marital status is the leading held-out permutation feature in both model families, but its measured AUC drop is about 0.1174 for logistic regression and 0.0460 for random forest. The difference illustrates the dependence of permutation importance on the fitted model. It is not causal attribution, and excluding protected variables does not remove proxies or establish fairness.</p>
-      </div>
-      <div class="repo-evidence" aria-label="Explainable AI evidence snapshot">
-        <div class="repo-evidence-item"><span class="repo-evidence-value">48,842</span><span class="repo-evidence-label">records</span></div>
-        <div class="repo-evidence-item"><span class="repo-evidence-value">0.9174</span><span class="repo-evidence-label">RF ROC-AUC, all</span></div>
-        <div class="repo-evidence-item"><span class="repo-evidence-value">0.9167</span><span class="repo-evidence-label">RF ROC-AUC, excluded</span></div>
-        <div class="repo-evidence-item"><span class="repo-evidence-value">0</span><span class="repo-evidence-label">duplicate-group overlap</span></div>
-      </div>
-      <div class="repo-data-note"><strong>Data source and provenance:</strong> UCI Adult / Census Income, dataset 2, DOI 10.24432/C5XW20. The source archive is hash-validated, and exact predictor vectors are grouped before splitting to prevent duplicate profiles from crossing the train-test boundary.</div>
-      <div class="repo-links">
-        <a href="https://github.com/devissaputra/explainable_ai/blob/main/CALCULATIONS.md" target="_blank" rel="noopener noreferrer">Methods &amp; calculations</a>
-        <a href="https://github.com/devissaputra/explainable_ai" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Repository</a>
-        <a href="https://github.com/devissaputra/explainable_ai/blob/main/paper/results.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-chart-line"></i> Results</a>
-        <a href="https://github.com/devissaputra/explainable_ai/blob/main/paper/paper.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pen"></i> Manuscript</a>
-        <a href="https://github.com/devissaputra/explainable_ai/blob/main/DATA.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-database"></i> Data &amp; provenance</a>
-      </div>
-    </div>
-  </div>
-</article>
-<article class="repo-project research-bundle" id="mini_transformers_sequences">
-  <header class="repo-project-heading"><div class="repo-kicker">Empirical Study · AI Engineering</div>
-    <h3>Transformer Forecasting on WDC-SILSO</h3></header>
-  <div class="repo-project-grid">
-    <div class="repo-visuals">
-      <figure class="repo-visual"><a class="figure-link" href="assets/aieng/mini_transformers_sequences/review_overview.svg?v=20260927-aieng-empirical-2" target="_blank" rel="noopener noreferrer" aria-label="Open Transformer forecasting study overview at full size"><img loading="lazy" src="assets/aieng/mini_transformers_sequences/review_overview.svg?v=20260927-aieng-empirical-2" alt="Scientific overview of Transformer forecasting on the frozen WDC-SILSO monthly sunspot series, comparing model error across one, six and twelve month horizons."></a><figcaption>Study design and results</figcaption></figure>
-      <figure class="repo-visual"><a class="figure-link" href="assets/aieng/mini_transformers_sequences/review_calculations.svg?v=20260927-aieng-empirical-2" target="_blank" rel="noopener noreferrer" aria-label="Open Transformer forecasting processing pipeline at full size"><img loading="lazy" src="assets/aieng/mini_transformers_sequences/review_calculations.svg?v=20260927-aieng-empirical-2" alt="Scientific chronological processing and forecasting pipeline for WDC-SILSO, including frozen source data, supervised windows, baseline selection, Transformer training and moving-block uncertainty analysis."></a><figcaption>Data processing and forecasting pipeline</figcaption></figure>
-    </div>
-    <div>
-      <div class="repo-copy">
-        <p>This study compares a compact Transformer with simpler forecasting baselines on a long monthly time series. The frozen WDC-SILSO input contains 3,327 monthly sunspot observations from January 1749 through March 2026. Persistence, seasonal naive, ridge regression and histogram gradient boosting are compared with direct Transformer forecasts at one, six and twelve months. All methods use common chronological target dates, and the Transformer is repeated across three random seeds.</p>
-        <p>The Transformer has lower mean absolute error than histogram gradient boosting at one month, 15.914 versus 16.905, and at six months, 19.691 versus 20.537. At twelve months, its three-seed mean is 24.206 compared with 23.973 for gradient boosting, and variation across Transformer seeds is much larger. Seed-42 paired intervals against gradient boosting also cross zero at six and twelve months. The evidence therefore supports a horizon-dependent comparison, not a general claim that the Transformer is consistently superior.</p>
-      </div>
-      <div class="repo-evidence" aria-label="Transformer forecasting evidence snapshot">
-        <div class="repo-evidence-item"><span class="repo-evidence-value">3,327</span><span class="repo-evidence-label">monthly observations</span></div>
-        <div class="repo-evidence-item"><span class="repo-evidence-value">15.914</span><span class="repo-evidence-label">1 month Transformer MAE</span></div>
-        <div class="repo-evidence-item"><span class="repo-evidence-value">19.691</span><span class="repo-evidence-label">6 month Transformer MAE</span></div>
-        <div class="repo-evidence-item"><span class="repo-evidence-value">24.206</span><span class="repo-evidence-label">12 month Transformer MAE</span></div>
-      </div>
-      <div class="repo-data-note"><strong>Data source and provenance:</strong> WDC-SILSO Version 2.0 monthly mean total Sunspot Number, frozen from January 1749 through March 2026. The ordered model input is fingerprinted by SHA-256 so later SILSO updates cannot silently alter the study.</div>
-      <div class="repo-links">
-        <a href="https://github.com/devissaputra/mini_transformers_sequences/blob/main/CALCULATIONS.md" target="_blank" rel="noopener noreferrer">Methods &amp; calculations</a>
-        <a href="https://github.com/devissaputra/mini_transformers_sequences" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Repository</a>
-        <a href="https://github.com/devissaputra/mini_transformers_sequences/blob/main/paper/results.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-chart-line"></i> Results</a>
-        <a href="https://github.com/devissaputra/mini_transformers_sequences/blob/main/paper/paper.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pen"></i> Manuscript</a>
-        <a href="https://github.com/devissaputra/mini_transformers_sequences/blob/main/DATA.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-database"></i> Data &amp; provenance</a>
-      </div>
-    </div>
-  </div>
-</article>
- </section>
- <section class="repo-section" id="repositories">
-  <div class="eyebrow-rule"><h2>Repositories</h2></div>
-  <p class="repo-section-intro">5 implementation benchmarks using public datasets, with documented splits, baselines and limitations. These are not deployed systems or peer-reviewed publications.</p>
-      <div class="item-index repo-index grid-cols-3" aria-label="Repositories">
-        <a href="#imbalanced_learning">Imbalanced Learning</a>
-        <a href="#pca_clustering">PCA & Clustering</a>
-        <a href="#mlp_neural_network">MLP Benchmark</a>
-        <a href="#cnn_image_classification">CNN Benchmark</a>
-        <a href="#lstm_time_series">LSTM Forecasting</a>
-      </div>
-
-  <article class="repo-project" id="imbalanced_learning">
-  <header class="repo-project-heading"><div class="repo-kicker">AI Engineering · Implementation benchmark · 05</div>
-    <h3>Learning from Imbalanced Data</h3></header>
-<div class="repo-project-grid">
-   <div class="repo-visuals">
-    <figure class="repo-visual"><a class="figure-link" href="assets/aieng/imbalanced_learning/review_overview.svg?v=20260927-ai-engineering-repositories-2" target="_blank" rel="noopener noreferrer" aria-label="Open Learning from Imbalanced Data full benchmark story at full size"><img loading="lazy" src="assets/aieng/imbalanced_learning/review_overview.svg?v=20260927-ai-engineering-repositories-2" alt="Full benchmark story for Learning from Imbalanced Data: engineering question, dataset, protocol, comparison, result and interpretation boundary."></a><figcaption>Benchmark design and results</figcaption></figure>
-    <figure class="repo-visual"><a class="figure-link" href="assets/aieng/imbalanced_learning/review_calculations.svg?v=20260927-ai-engineering-repositories-2" target="_blank" rel="noopener noreferrer" aria-label="Open Learning from Imbalanced Data data processing workflow at full size"><img loading="lazy" src="assets/aieng/imbalanced_learning/review_calculations.svg?v=20260927-ai-engineering-repositories-2" alt="Data processing and benchmark workflow for Learning from Imbalanced Data, including the key calculation or design rule."></a><figcaption>Data processing and benchmark workflow</figcaption></figure>
-   </div>
-   <div>
-    
-    <div class="repo-copy"><p>This benchmark asks what changes when minority-class recovery becomes the focus rather than overall accuracy. It uses real Wisconsin Diagnostic Breast Cancer observations, retaining all 212 malignant cases and sampling 35 benign cases to create a deterministic minority scenario. Ordinary logistic regression, class-weighted logistic regression and a class-weighted random forest are then evaluated on the same stratified 70/30 split using average precision, precision, recall, F1 and balanced accuracy.</p><p>Class weighting improves the logistic model's minority F1 from 0.9091 to 0.9565, while the weighted random forest records 1.0000 on the held-out split. That perfect score is intentionally not presented as clinical reliability: the minority test sample is very small and the prevalence was deliberately altered for a methodological experiment. This comparison illustrates sensitivity to class weighting and the limitations of accuracy for imbalanced evaluation.</p></div>
-    
-    <div class="repo-links">
-      <a href="https://github.com/devissaputra/imbalanced_learning" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Repository</a>
-      <a href="https://github.com/devissaputra/imbalanced_learning/blob/main/README.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-lines"></i> README</a>
-      <a href="https://github.com/devissaputra/imbalanced_learning/blob/main/results/metrics.json" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-chart-line"></i> Recorded results</a>
-      <a href="https://github.com/devissaputra/imbalanced_learning/blob/main/paper/paper.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pen"></i> Working paper</a>
-      <a href="https://github.com/devissaputra/imbalanced_learning/blob/main/DATA.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-database"></i> Data &amp; provenance</a>
-      <a href="https://github.com/devissaputra/imbalanced_learning/blob/main/CALCULATIONS.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-calculator"></i> Method &amp; calculations</a>
-    </div>
-   </div>
-  </div>
- </article>
-<article class="repo-project" id="pca_clustering">
-  <header class="repo-project-heading"><div class="repo-kicker">AI Engineering · Implementation benchmark · 06</div>
-    <h3>PCA and K-Means Clustering</h3></header>
-<div class="repo-project-grid">
-   <div class="repo-visuals">
-    <figure class="repo-visual"><a class="figure-link" href="assets/aieng/pca_clustering/review_overview.svg?v=20260927-ai-engineering-repositories-2" target="_blank" rel="noopener noreferrer" aria-label="Open PCA and K-Means Clustering full benchmark story at full size"><img loading="lazy" src="assets/aieng/pca_clustering/review_overview.svg?v=20260927-ai-engineering-repositories-2" alt="Full benchmark story for PCA and K-Means Clustering: engineering question, dataset, protocol, comparison, result and interpretation boundary."></a><figcaption>Benchmark design and results</figcaption></figure>
-    <figure class="repo-visual"><a class="figure-link" href="assets/aieng/pca_clustering/review_calculations.svg?v=20260927-ai-engineering-repositories-2" target="_blank" rel="noopener noreferrer" aria-label="Open PCA and K-Means Clustering data processing workflow at full size"><img loading="lazy" src="assets/aieng/pca_clustering/review_calculations.svg?v=20260927-ai-engineering-repositories-2" alt="Data processing and benchmark workflow for PCA and K-Means Clustering, including the key calculation or design rule."></a><figcaption>Data processing and benchmark workflow</figcaption></figure>
-   </div>
-   <div>
-    
-    <div class="repo-copy"><p>This study separates two tasks that are often mixed together: choosing a clustering solution and drawing a picture of it. The Wine dataset provides 178 observations with 13 chemical features, which are standardized before K-means is fitted for k = 2 through 6. The number of clusters is selected using silhouette score in the full 13-dimensional space; only after that decision is fixed is a two-component PCA projection created for visualization.</p><p>The selected solution has k = 3 with a full-space silhouette of 0.2849. The same assignments look much cleaner in the two-dimensional PCA view, where silhouette rises to 0.5583, and the post-hoc adjusted Rand index against known wine classes is 0.8975. The 2-dimensional projection yields greater apparent separation; model selection therefore remains based on the original feature space.</p></div>
-    
-    <div class="repo-links">
-      <a href="https://github.com/devissaputra/pca_clustering" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Repository</a>
-      <a href="https://github.com/devissaputra/pca_clustering/blob/main/README.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-lines"></i> README</a>
-      <a href="https://github.com/devissaputra/pca_clustering/blob/main/results/metrics.json" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-chart-line"></i> Recorded results</a>
-      <a href="https://github.com/devissaputra/pca_clustering/blob/main/paper/paper.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pen"></i> Working paper</a>
-      <a href="https://github.com/devissaputra/pca_clustering/blob/main/DATA.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-database"></i> Data &amp; provenance</a>
-      <a href="https://github.com/devissaputra/pca_clustering/blob/main/CALCULATIONS.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-calculator"></i> Method &amp; calculations</a>
-    </div>
-   </div>
-  </div>
- </article>
-<article class="repo-project" id="mlp_neural_network">
-  <header class="repo-project-heading"><div class="repo-kicker">AI Engineering · Implementation benchmark · 07</div>
-    <h3>MLP vs Linear Baseline on Handwritten Digits</h3></header>
-<div class="repo-project-grid">
-   <div class="repo-visuals">
-    <figure class="repo-visual"><a class="figure-link" href="assets/aieng/mlp_neural_network/review_overview.svg?v=20260927-ai-engineering-repositories-2" target="_blank" rel="noopener noreferrer" aria-label="Open MLP vs Linear Baseline on Handwritten Digits full benchmark story at full size"><img loading="lazy" src="assets/aieng/mlp_neural_network/review_overview.svg?v=20260927-ai-engineering-repositories-2" alt="Full benchmark story for MLP vs Linear Baseline on Handwritten Digits: engineering question, dataset, protocol, comparison, result and interpretation boundary."></a><figcaption>Benchmark design and results</figcaption></figure>
-    <figure class="repo-visual"><a class="figure-link" href="assets/aieng/mlp_neural_network/review_calculations.svg?v=20260927-ai-engineering-repositories-2" target="_blank" rel="noopener noreferrer" aria-label="Open MLP vs Linear Baseline on Handwritten Digits data processing workflow at full size"><img loading="lazy" src="assets/aieng/mlp_neural_network/review_calculations.svg?v=20260927-ai-engineering-repositories-2" alt="Data processing and benchmark workflow for MLP vs Linear Baseline on Handwritten Digits, including the key calculation or design rule."></a><figcaption>Data processing and benchmark workflow</figcaption></figure>
-   </div>
-   <div>
-    
-    <div class="repo-copy"><p>This benchmark asks whether a nonlinear multilayer perceptron actually earns its additional complexity on the scikit-learn handwritten-digits dataset. Both models use the same stratified split and training-fitted standardization: multinomial logistic regression is the linear baseline, while the MLP uses two hidden layers with 128 and 64 units and early stopping. Accuracy and macro-F1 are compared on 450 held-out images.</p><p>The linear baseline performs better on this split. Logistic regression reaches 0.9778 accuracy and 0.9776 macro-F1, compared with 0.9578 and 0.9575 for the MLP, which stops after 29 iterations. The negative result provides evidence against a benefit from the additional model complexity under this protocol. Under this protocol, extra nonlinear capacity does not justify itself; the result does not claim that linear models are universally superior.</p></div>
-    
-    <div class="repo-links">
-      <a href="https://github.com/devissaputra/mlp_neural_network" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Repository</a>
-      <a href="https://github.com/devissaputra/mlp_neural_network/blob/main/README.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-lines"></i> README</a>
-      <a href="https://github.com/devissaputra/mlp_neural_network/blob/main/results/metrics.json" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-chart-line"></i> Recorded results</a>
-      <a href="https://github.com/devissaputra/mlp_neural_network/blob/main/paper/paper.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pen"></i> Working paper</a>
-      <a href="https://github.com/devissaputra/mlp_neural_network/blob/main/DATA.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-database"></i> Data &amp; provenance</a>
-      <a href="https://github.com/devissaputra/mlp_neural_network/blob/main/CALCULATIONS.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-calculator"></i> Method &amp; calculations</a>
-    </div>
-   </div>
-  </div>
- </article>
-<article class="repo-project" id="cnn_image_classification">
-  <header class="repo-project-heading"><div class="repo-kicker">AI Engineering · Implementation benchmark · 08</div>
-    <h3>CNN vs Flattened Linear Baseline on Digits</h3></header>
-<div class="repo-project-grid">
-   <div class="repo-visuals">
-    <figure class="repo-visual"><a class="figure-link" href="assets/aieng/cnn_image_classification/review_overview.svg?v=20260927-ai-engineering-repositories-2" target="_blank" rel="noopener noreferrer" aria-label="Open CNN vs Flattened Linear Baseline on Digits full benchmark story at full size"><img loading="lazy" src="assets/aieng/cnn_image_classification/review_overview.svg?v=20260927-ai-engineering-repositories-2" alt="Full benchmark story for CNN vs Flattened Linear Baseline on Digits: engineering question, dataset, protocol, comparison, result and interpretation boundary."></a><figcaption>Benchmark design and results</figcaption></figure>
-    <figure class="repo-visual"><a class="figure-link" href="assets/aieng/cnn_image_classification/review_calculations.svg?v=20260927-ai-engineering-repositories-2" target="_blank" rel="noopener noreferrer" aria-label="Open CNN vs Flattened Linear Baseline on Digits data processing workflow at full size"><img loading="lazy" src="assets/aieng/cnn_image_classification/review_calculations.svg?v=20260927-ai-engineering-repositories-2" alt="Data processing and benchmark workflow for CNN vs Flattened Linear Baseline on Digits, including the key calculation or design rule."></a><figcaption>Data processing and benchmark workflow</figcaption></figure>
-   </div>
-   <div>
-    
-    <div class="repo-copy"><p>This experiment tests whether preserving image structure helps on the same small handwritten-digit domain. A flattened logistic-regression model provides the baseline, while a compact PyTorch CNN keeps the 8×8 images in two dimensions and applies two convolutional stages before a final classifier. Both models use the same stratified 75/25 split, and the CNN training procedure is fixed at 14 epochs with 6,090 trainable parameters.</p><p>The CNN reaches 0.9733 accuracy and 0.9729 macro-F1, compared with 0.9622 and 0.9620 for logistic regression. The roughly 1.11-percentage-point accuracy gain is consistent with a modest benefit from the spatial inductive bias, but it comes from one split and one seed with no repeated-seed uncertainty interval. The improvement is specific to this configuration and does not establish general CNN superiority.</p></div>
-    
-    <div class="repo-links">
-      <a href="https://github.com/devissaputra/cnn_image_classification" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Repository</a>
-      <a href="https://github.com/devissaputra/cnn_image_classification/blob/main/README.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-lines"></i> README</a>
-      <a href="https://github.com/devissaputra/cnn_image_classification/blob/main/results/metrics.json" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-chart-line"></i> Recorded results</a>
-      <a href="https://github.com/devissaputra/cnn_image_classification/blob/main/paper/paper.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pen"></i> Working paper</a>
-      <a href="https://github.com/devissaputra/cnn_image_classification/blob/main/DATA.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-database"></i> Data &amp; provenance</a>
-      <a href="https://github.com/devissaputra/cnn_image_classification/blob/main/CALCULATIONS.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-calculator"></i> Method &amp; calculations</a>
-    </div>
-   </div>
-  </div>
- </article>
-<article class="repo-project" id="lstm_time_series">
-  <header class="repo-project-heading"><div class="repo-kicker">AI Engineering · Implementation benchmark · 09</div>
-    <h3>LSTM Forecasting for Mauna Loa CO₂</h3></header>
-<div class="repo-project-grid">
-   <div class="repo-visuals">
-    <figure class="repo-visual"><a class="figure-link" href="assets/aieng/lstm_time_series/review_overview.svg?v=20260927-ai-engineering-repositories-2" target="_blank" rel="noopener noreferrer" aria-label="Open LSTM Forecasting for Mauna Loa CO₂ full benchmark story at full size"><img loading="lazy" src="assets/aieng/lstm_time_series/review_overview.svg?v=20260927-ai-engineering-repositories-2" alt="Full benchmark story for LSTM Forecasting for Mauna Loa CO₂: engineering question, dataset, protocol, comparison, result and interpretation boundary."></a><figcaption>Benchmark design and results</figcaption></figure>
-    <figure class="repo-visual"><a class="figure-link" href="assets/aieng/lstm_time_series/review_calculations.svg?v=20260927-ai-engineering-repositories-2" target="_blank" rel="noopener noreferrer" aria-label="Open LSTM Forecasting for Mauna Loa CO₂ data processing workflow at full size"><img loading="lazy" src="assets/aieng/lstm_time_series/review_calculations.svg?v=20260927-ai-engineering-repositories-2" alt="Data processing and benchmark workflow for LSTM Forecasting for Mauna Loa CO₂, including the key calculation or design rule."></a><figcaption>Data processing and benchmark workflow</figcaption></figure>
-   </div>
-   <div>
-    
-    <div class="repo-copy"><p>This forecasting benchmark compares persistence, ridge autoregression and a compact LSTM for next-week Mauna Loa CO₂. Weekly observations are ordered chronologically, missing weeks are handled with past-only forward filling, and each example uses the previous 24 weeks to predict the next. The 2,260 windows are split into 1,808 training and 452 test windows in time order, with normalization fitted only on the training history.</p><p>The corrected run favors the simpler models: ridge achieves RMSE 0.4639 ppm, persistence 0.5135 ppm and the LSTM 1.0751 ppm. The earlier future-dependent interpolation was removed and the corrected 20-epoch run was reproduced successfully in GitHub Actions. This is a rolling one-step evaluation using one seed and one test era, so the result is specific to the tested LSTM, forecast design and evaluation period.</p></div>
-    
-    <div class="repo-links">
-      <a href="https://github.com/devissaputra/lstm_time_series" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Repository</a>
-      <a href="https://github.com/devissaputra/lstm_time_series/blob/main/README.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-lines"></i> README</a>
-      <a href="https://github.com/devissaputra/lstm_time_series/blob/main/results/metrics.json" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-chart-line"></i> Recorded results</a>
-      <a href="https://github.com/devissaputra/lstm_time_series/blob/main/paper/paper.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pen"></i> Working paper</a>
-      <a href="https://github.com/devissaputra/lstm_time_series/blob/main/DATA.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-database"></i> Data &amp; provenance</a>
-      <a href="https://github.com/devissaputra/lstm_time_series/blob/main/CALCULATIONS.md" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-calculator"></i> Method &amp; calculations</a>
-    </div>
-   </div>
-  </div>
- </article>
- </section>
- <footer>© Devis Saputra · AI Engineering portfolio</footer>
+<body>
+<a class="skip" href="#main-content">Skip to main content</a>
+<header class="mast"><nav class="wrap" aria-label="Main"><a class="brand" href="index.html" aria-label="Devis Saputra home"><svg width="37" height="34" viewBox="0 0 37 34" aria-hidden="true"><path d="M1 3h6c6 0 9 3 11 5v24c-3-3-6-4-11-4H1Z" fill="#143960"></path><path d="M21 8 36 1v24l-15 7Z" fill="#107565"></path><path d="m25 13 7-3m-7 9 7-3" stroke="white" stroke-width="2"></path></svg><span>Devis Saputra</span></a>
+<a href="aieducation.html">AI in education</a>
+<a href="learningdevelopment.html">L&amp;D</a>
+<a href="instructionaldesign.html">Instructional design</a>
+<a href="index.html#publications">Publications</a>
+<a href="index.html#work">Experience</a>
+<a href="index.html#contact">Contact</a>
+</nav></header>
+<main class="wrap" id="main-content">
+<header class="opening" id="overview"><h1>AI engineering</h1><p>My work with education data depends on a few basic checks. Are predicted probabilities reliable? Could the model have known that feature at the time? Would a simpler baseline do as well? These studies examine those questions on public datasets outside education.</p><nav class="links" aria-label="On this page"><a href="#research-bundles">Model evaluation</a><a href="#repositories">Implementation benchmarks</a></nav></header>
+<section class="set" id="research-bundles"><h2>Model evaluation</h2><article class="case" id="classification_calibration"><header><div class="label">UCI Bank Marketing · Probability calibration</div><h3>Can probabilities improve while rankings stay the same?</h3></header>
+ <div class="copy"><p>I compared uncalibrated, sigmoid and isotonic logistic regression across five stratified holdouts of 45,211 records. I fit preprocessing and calibration within each training split. Isotonic calibration reduced mean Brier score from 0.0720 to 0.0693 while ROC-AUC stayed near 0.906.</p><p>The main analysis includes call duration. Because that value is unavailable before a call, I also tested a version without it. The same timing issue arises when predicting student risk before grades are available.</p><div class="links"><a href="https://github.com/devissaputra/classification_calibration/blob/main/CALCULATIONS.md">Methods &amp; calculations</a> <a href="https://github.com/devissaputra/classification_calibration">Repository</a> <a href="https://github.com/devissaputra/classification_calibration/blob/main/paper/results.md">Results</a></div><details class="record"><summary>Methods and supporting files</summary><div class="links"><a href="https://github.com/devissaputra/classification_calibration/blob/main/paper/paper.md">Working manuscript</a> <a href="https://github.com/devissaputra/classification_calibration/blob/main/DATA.md">Data &amp; provenance</a></div></details><details class="gallery"><summary>Study figures</summary><div class="images"><a href="assets/aieng/classification_calibration/review_overview.svg?v=20260927-aieng-empirical-2"><img loading="lazy" src="assets/aieng/classification_calibration/review_overview.svg?v=20260927-aieng-empirical-2" alt=""><span>Study design and results</span></a><a href="assets/aieng/classification_calibration/review_calculations.svg?v=20260927-aieng-empirical-2"><img loading="lazy" src="assets/aieng/classification_calibration/review_calculations.svg?v=20260927-aieng-empirical-2" alt=""><span>Data processing and evaluation pipeline</span></a></div></details></div></article>
+<article class="case" id="anomaly_detection"><header><div class="label">Numenta Anomaly Benchmark · Temporal evaluation</div><h3>Does an alert budget hold up over time?</h3></header>
+ <div class="copy"><p>I used the first 50% of four time series to fit the models, the next 20% to calibrate thresholds and the remaining 30% to test them. I compared an Isolation Forest with a median-based baseline and kept benchmark labels out of fitting and threshold selection.</p><p>At a 5% validation alert budget, the Isolation Forest’s test false-positive rate ranged from 3.00% for request latency to 23.38% for ambient temperature. A validation budget gave little assurance about future false alarms across streams.</p><div class="links"><a href="https://github.com/devissaputra/anomaly_detection/blob/main/CALCULATIONS.md">Methods &amp; calculations</a> <a href="https://github.com/devissaputra/anomaly_detection">Repository</a> <a href="https://github.com/devissaputra/anomaly_detection/blob/main/paper/results.md">Results</a></div><details class="record"><summary>Methods and supporting files</summary><div class="links"><a href="https://github.com/devissaputra/anomaly_detection/blob/main/paper/paper.md">Working manuscript</a> <a href="https://github.com/devissaputra/anomaly_detection/blob/main/DATA.md">Data &amp; provenance</a></div></details><details class="gallery"><summary>Study figures</summary><div class="images"><a href="assets/aieng/anomaly_detection/review_overview.svg?v=20260927-aieng-empirical-2"><img loading="lazy" src="assets/aieng/anomaly_detection/review_overview.svg?v=20260927-aieng-empirical-2" alt=""><span>Study design and results</span></a><a href="assets/aieng/anomaly_detection/review_calculations.svg?v=20260927-aieng-empirical-2"><img loading="lazy" src="assets/aieng/anomaly_detection/review_calculations.svg?v=20260927-aieng-empirical-2" alt=""><span>Data processing and evaluation pipeline</span></a></div></details></div></article>
+<article class="case" id="explainable_ai"><header><div class="label">UCI Adult · Model interpretation</div><h3>How much does a feature ranking depend on the model?</h3></header>
+ <div class="copy"><p>I grouped duplicate predictor profiles before splitting 48,842 records. I tested logistic regression and random forests with and without race and sex as predictors. Permuting marital status reduced ROC-AUC by about 0.1174 for logistic regression and 0.0460 for the forest.</p><p>Both models ranked the feature first, yet the size of the drop differed. Permutation importance describes dependence in a fitted model. It cannot establish a causal relationship or rule out proxy effects.</p><div class="links"><a href="https://github.com/devissaputra/explainable_ai/blob/main/CALCULATIONS.md">Methods &amp; calculations</a> <a href="https://github.com/devissaputra/explainable_ai">Repository</a> <a href="https://github.com/devissaputra/explainable_ai/blob/main/paper/results.md">Results</a></div><details class="record"><summary>Methods and supporting files</summary><div class="links"><a href="https://github.com/devissaputra/explainable_ai/blob/main/paper/paper.md">Working manuscript</a> <a href="https://github.com/devissaputra/explainable_ai/blob/main/DATA.md">Data &amp; provenance</a></div></details><details class="gallery"><summary>Study figures</summary><div class="images"><a href="assets/aieng/explainable_ai/review_overview.svg?v=20260927-aieng-empirical-2"><img loading="lazy" src="assets/aieng/explainable_ai/review_overview.svg?v=20260927-aieng-empirical-2" alt=""><span>Study design and results</span></a><a href="assets/aieng/explainable_ai/review_calculations.svg?v=20260927-aieng-empirical-2"><img loading="lazy" src="assets/aieng/explainable_ai/review_calculations.svg?v=20260927-aieng-empirical-2" alt=""><span>Data processing and audit pipeline</span></a></div></details></div></article>
+<article class="case" id="mini_transformers_sequences"><header><div class="label">WDC-SILSO · Time series</div><h3>Does a forecasting advantage persist at longer horizons?</h3></header>
+ <div class="copy"><p>I compared a compact Transformer against four baselines on 3,327 monthly sunspot observations. All models used common target dates. I repeated the Transformer across three seeds.</p><p>At one month the Transformer’s mean absolute error was 15.914 versus 16.905 for histogram gradient boosting. At twelve months the order reversed, with 24.206 versus 23.973. The longer horizon also showed more variation across seeds.</p><div class="links"><a href="https://github.com/devissaputra/mini_transformers_sequences/blob/main/CALCULATIONS.md">Methods &amp; calculations</a> <a href="https://github.com/devissaputra/mini_transformers_sequences">Repository</a> <a href="https://github.com/devissaputra/mini_transformers_sequences/blob/main/paper/results.md">Results</a></div><details class="record"><summary>Methods and supporting files</summary><div class="links"><a href="https://github.com/devissaputra/mini_transformers_sequences/blob/main/paper/paper.md">Working manuscript</a> <a href="https://github.com/devissaputra/mini_transformers_sequences/blob/main/DATA.md">Data &amp; provenance</a></div></details><details class="gallery"><summary>Study figures</summary><div class="images"><a href="assets/aieng/mini_transformers_sequences/review_overview.svg?v=20260927-aieng-empirical-2"><img loading="lazy" src="assets/aieng/mini_transformers_sequences/review_overview.svg?v=20260927-aieng-empirical-2" alt=""><span>Study design and results</span></a><a href="assets/aieng/mini_transformers_sequences/review_calculations.svg?v=20260927-aieng-empirical-2"><img loading="lazy" src="assets/aieng/mini_transformers_sequences/review_calculations.svg?v=20260927-aieng-empirical-2" alt=""><span>Data processing and forecasting pipeline</span></a></div></details></div></article>
+</section>
+<section class="set" id="repositories"><h2>Implementation benchmarks</h2><article class="case" id="imbalanced_learning"><header><div class="label">Wisconsin diagnostic dataset · Methods exercise</div><h3>Changing class weights in a small sample</h3></header>
+ <div class="copy"><p>I deliberately altered class prevalence by retaining 212 malignant observations and sampling 35 benign observations. On a single stratified split, weighting increased logistic regression’s minority-class F1 from 0.9091 to 0.9565. The small minority test sample and artificial prevalence limit this to a demonstration of evaluation methods.</p><div class="links"><a href="https://github.com/devissaputra/imbalanced_learning">Repository</a> <a href="https://github.com/devissaputra/imbalanced_learning/blob/main/README.md">README</a> <a href="https://github.com/devissaputra/imbalanced_learning/blob/main/results/metrics.json">Recorded results</a></div><details class="record"><summary>Methods and supporting files</summary><div class="links"><a href="https://github.com/devissaputra/imbalanced_learning/blob/main/paper/paper.md">Working manuscript</a> <a href="https://github.com/devissaputra/imbalanced_learning/blob/main/DATA.md">Data &amp; provenance</a> <a href="https://github.com/devissaputra/imbalanced_learning/blob/main/CALCULATIONS.md">Method &amp; calculations</a></div></details><details class="gallery"><summary>Study figures</summary><div class="images"><a href="assets/aieng/imbalanced_learning/review_overview.svg?v=20260927-ai-engineering-repositories-2"><img loading="lazy" src="assets/aieng/imbalanced_learning/review_overview.svg?v=20260927-ai-engineering-repositories-2" alt=""><span>Benchmark design and results</span></a><a href="assets/aieng/imbalanced_learning/review_calculations.svg?v=20260927-ai-engineering-repositories-2"><img loading="lazy" src="assets/aieng/imbalanced_learning/review_calculations.svg?v=20260927-ai-engineering-repositories-2" alt=""><span>Data processing and benchmark workflow</span></a></div></details></div></article>
+<article class="case" id="pca_clustering"><header><div class="label">Wine dataset · Unsupervised learning</div><h3>What a two-dimensional plot can exaggerate</h3></header>
+ <div class="copy"><p>I selected three clusters in the full standardized space of 13 features using 178 observations. The silhouette score was 0.2849 in that space and 0.5583 after projection onto two principal components. The plotted clusters appeared more separated despite retaining the same assignments.</p><div class="links"><a href="https://github.com/devissaputra/pca_clustering">Repository</a> <a href="https://github.com/devissaputra/pca_clustering/blob/main/README.md">README</a> <a href="https://github.com/devissaputra/pca_clustering/blob/main/results/metrics.json">Recorded results</a></div><details class="record"><summary>Methods and supporting files</summary><div class="links"><a href="https://github.com/devissaputra/pca_clustering/blob/main/paper/paper.md">Working manuscript</a> <a href="https://github.com/devissaputra/pca_clustering/blob/main/DATA.md">Data &amp; provenance</a> <a href="https://github.com/devissaputra/pca_clustering/blob/main/CALCULATIONS.md">Method &amp; calculations</a></div></details><details class="gallery"><summary>Study figures</summary><div class="images"><a href="assets/aieng/pca_clustering/review_overview.svg?v=20260927-ai-engineering-repositories-2"><img loading="lazy" src="assets/aieng/pca_clustering/review_overview.svg?v=20260927-ai-engineering-repositories-2" alt=""><span>Benchmark design and results</span></a><a href="assets/aieng/pca_clustering/review_calculations.svg?v=20260927-ai-engineering-repositories-2"><img loading="lazy" src="assets/aieng/pca_clustering/review_calculations.svg?v=20260927-ai-engineering-repositories-2" alt=""><span>Data processing and benchmark workflow</span></a></div></details></div></article>
+<article class="case" id="mlp_neural_network"><header><div class="label">Handwritten digits · Classification</div><h3>Testing a neural network against a linear baseline</h3></header>
+ <div class="copy"><p>I compared two models on 450 held-out images with training-only standardization. Logistic regression achieved 97.78% accuracy, compared with 95.78% for a two-layer perceptron. This split offered no evidence that the extra layers helped.</p><div class="links"><a href="https://github.com/devissaputra/mlp_neural_network">Repository</a> <a href="https://github.com/devissaputra/mlp_neural_network/blob/main/README.md">README</a> <a href="https://github.com/devissaputra/mlp_neural_network/blob/main/results/metrics.json">Recorded results</a></div><details class="record"><summary>Methods and supporting files</summary><div class="links"><a href="https://github.com/devissaputra/mlp_neural_network/blob/main/paper/paper.md">Working manuscript</a> <a href="https://github.com/devissaputra/mlp_neural_network/blob/main/DATA.md">Data &amp; provenance</a> <a href="https://github.com/devissaputra/mlp_neural_network/blob/main/CALCULATIONS.md">Method &amp; calculations</a></div></details><details class="gallery"><summary>Study figures</summary><div class="images"><a href="assets/aieng/mlp_neural_network/review_overview.svg?v=20260927-ai-engineering-repositories-2"><img loading="lazy" src="assets/aieng/mlp_neural_network/review_overview.svg?v=20260927-ai-engineering-repositories-2" alt=""><span>Benchmark design and results</span></a><a href="assets/aieng/mlp_neural_network/review_calculations.svg?v=20260927-ai-engineering-repositories-2"><img loading="lazy" src="assets/aieng/mlp_neural_network/review_calculations.svg?v=20260927-ai-engineering-repositories-2" alt=""><span>Data processing and benchmark workflow</span></a></div></details></div></article>
+<article class="case" id="cnn_image_classification"><header><div class="label">Handwritten digits · Spatial structure</div><h3>Preserving the image grid</h3></header>
+ <div class="copy"><p>In a separate experiment, a convolutional network used the 8 × 8 pixel grid while logistic regression used flattened inputs. Accuracy reached 97.33% versus 96.22%. This estimate comes from one split and one seed, so comparisons belong within this experiment.</p><div class="links"><a href="https://github.com/devissaputra/cnn_image_classification">Repository</a> <a href="https://github.com/devissaputra/cnn_image_classification/blob/main/README.md">README</a> <a href="https://github.com/devissaputra/cnn_image_classification/blob/main/results/metrics.json">Recorded results</a></div><details class="record"><summary>Methods and supporting files</summary><div class="links"><a href="https://github.com/devissaputra/cnn_image_classification/blob/main/paper/paper.md">Working manuscript</a> <a href="https://github.com/devissaputra/cnn_image_classification/blob/main/DATA.md">Data &amp; provenance</a> <a href="https://github.com/devissaputra/cnn_image_classification/blob/main/CALCULATIONS.md">Method &amp; calculations</a></div></details><details class="gallery"><summary>Study figures</summary><div class="images"><a href="assets/aieng/cnn_image_classification/review_overview.svg?v=20260927-ai-engineering-repositories-2"><img loading="lazy" src="assets/aieng/cnn_image_classification/review_overview.svg?v=20260927-ai-engineering-repositories-2" alt=""><span>Benchmark design and results</span></a><a href="assets/aieng/cnn_image_classification/review_calculations.svg?v=20260927-ai-engineering-repositories-2"><img loading="lazy" src="assets/aieng/cnn_image_classification/review_calculations.svg?v=20260927-ai-engineering-repositories-2" alt=""><span>Data processing and benchmark workflow</span></a></div></details></div></article>
+<article class="case" id="lstm_time_series"><header><div class="label">Mauna Loa CO₂ · Forecasting</div><h3>Correcting a forecast that used future information</h3></header>
+ <div class="copy"><p>I replaced interpolation that used future values with forward filling from past observations. Each forecast used the preceding 24 weeks. On 452 test windows, root mean squared error was 0.4639 ppm for ridge regression, 0.5135 for persistence and 1.0751 for the LSTM. The simpler models performed better in the corrected run.</p><div class="links"><a href="https://github.com/devissaputra/lstm_time_series">Repository</a> <a href="https://github.com/devissaputra/lstm_time_series/blob/main/README.md">README</a> <a href="https://github.com/devissaputra/lstm_time_series/blob/main/results/metrics.json">Recorded results</a></div><details class="record"><summary>Methods and supporting files</summary><div class="links"><a href="https://github.com/devissaputra/lstm_time_series/blob/main/paper/paper.md">Working manuscript</a> <a href="https://github.com/devissaputra/lstm_time_series/blob/main/DATA.md">Data &amp; provenance</a> <a href="https://github.com/devissaputra/lstm_time_series/blob/main/CALCULATIONS.md">Method &amp; calculations</a></div></details><details class="gallery"><summary>Study figures</summary><div class="images"><a href="assets/aieng/lstm_time_series/review_overview.svg?v=20260927-ai-engineering-repositories-2"><img loading="lazy" src="assets/aieng/lstm_time_series/review_overview.svg?v=20260927-ai-engineering-repositories-2" alt=""><span>Benchmark design and results</span></a><a href="assets/aieng/lstm_time_series/review_calculations.svg?v=20260927-ai-engineering-repositories-2"><img loading="lazy" src="assets/aieng/lstm_time_series/review_calculations.svg?v=20260927-ai-engineering-repositories-2" alt=""><span>Data processing and benchmark workflow</span></a></div></details></div></article>
+</section>
+<nav aria-label="Other work" class="further"><h2>More from the portfolio</h2><div class="links"><a href="index.html">Overview</a> <a href="aieducation.html">AI in education</a> <a href="learningdevelopment.html">L&amp;D</a> <a href="instructionaldesign.html">Instructional design</a> <a href="research.html">Earlier research</a> <a href="systemsengineering.html">Systems engineering</a> <a href="assets/cv/Devis_Wawan_Saputra_Academic_CV.pdf">Academic CV (PDF)</a></div></nav>
 </main>
-</div>
+<footer class="wrap" id="contact">
+  <h2>Contact</h2>
+  <p>I’m based in Indonesia and seeking doctoral research opportunities in AI in education and learning analytics. I also welcome collaborations on curriculum design, workplace learning and the evaluation of learning systems.</p>
+  <div class="links">
+    <a href="mailto:devis.saputra@gmail.com">devis.saputra@gmail.com</a>
+    <a href="https://www.linkedin.com/in/devissaputra/">LinkedIn</a>
+    <a href="https://www.xing.com/profile/Devis_Saputra">Xing</a>
+    <a href="https://orcid.org/0000-0002-7133-9410">ORCID</a>
+    <a href="#main-content">Back to top ↑</a>
+  </div>
+  </footer>
 </body>
 </html>
-

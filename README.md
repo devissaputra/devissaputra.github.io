@@ -1,31 +1,17 @@
-# Devis Saputra Portfolio
+# Devis Wawan Saputra
 
-This repository powers my current personal portfolio on GitHub Pages.
+[Portfolio](https://devissaputra.github.io/) · [Academic CV](https://devissaputra.github.io/assets/cv/Devis_Wawan_Saputra_Academic_CV.pdf) · [ORCID](https://orcid.org/0000-0002-7133-9410)
 
-**Live site:** https://devissaputra.github.io/
+I design learning systems and study how the information available to a model affects its predictions about learners.
 
-The portfolio brings together three areas of work:
+## Selected work
 
-1. **Research**, including AI Engineering as a research area, academic research, applied R&D, and AI model evaluation.
-2. **Learning & Development**, including learning systems, instructional design, curriculum architecture, academic program development, and quality assurance.
-3. **AI in Education**, including research prototypes in generative AI, learning analytics, responsible AI, explainability, multimodal analytics, privacy, collaborative learning, and classroom discourse.
+- [AI in education](https://devissaputra.github.io/aieducation.html) covers matched-history knowledge tracing, assessment submission and course outcomes, and three further studies. Preprints, empirical studies and synthetic demonstrations are labeled separately.
+- [Instructional design](https://devissaputra.github.io/instructionaldesign.html) follows the 17-week engineering capstone from field observation through prototype evaluation and oral defense. The page links to the original teaching materials.
+- [Learning and development](https://devissaputra.github.io/learningdevelopment.html) documents Rocketversity, the curriculum revision at Institut Teknologi Del, teaching projects and independent workforce studies.
 
-The site is intentionally lightweight and uses static HTML and CSS so the content remains easy to inspect, maintain, and publish through GitHub Pages.
+## Supporting work
 
-## Main pages
+[Earlier research](https://devissaputra.github.io/research.html) · [AI engineering](https://devissaputra.github.io/aiengineering.html) · [Systems engineering](https://devissaputra.github.io/systemsengineering.html) · [Publications](https://devissaputra.github.io/#publications)
 
-`index.html` contains the academic and professional overview.
-
-`research.html` contains research experience, degree research, applied R&D, and systems evaluation work.
-
-`learningdevelopment.html` contains the Learning & Development project portfolio and supporting evidence.
-
-`aieducation.html` contains the AI in Education research portfolio and links to the corresponding GitHub repositories.
-
-## Contact
-
-LinkedIn: https://linkedin.com/in/devissaputra
-
-GitHub: https://github.com/devissaputra
-
-ORCID: https://orcid.org/0000-0002-7133-9410
+The site uses static HTML on GitHub Pages. The English portfolio pages share `assets/portfolio.css`. The teaching plan and project records use native disclosures. The knowledge tracing figure uses radio buttons to compare [recorded scores](https://github.com/devissaputra/knowledge_tracing_benchmark/blob/main/results/matched_history_budget_2026.json) on identical test responses. The assessment figure uses the [full-refit bootstrap intervals](https://github.com/devissaputra/causal_learning_analytics/blob/main/results/oulad_metrics.json).
