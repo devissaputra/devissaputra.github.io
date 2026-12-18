@@ -36,7 +36,19 @@
  #portfolio .areas3 .label{margin-top:6px}
 }
 </style>
-</head>
+<style>
+.intro .bio .job-cvs{border:0;background:none;padding:0;margin:2px 0 8px;box-shadow:none}
+.job-cvs>summary{display:flex;align-items:center;justify-content:space-between;list-style:none;font-size:13px;font-weight:600;color:var(--blue);padding:5px 2px;cursor:pointer}
+.job-cvs>summary::-webkit-details-marker{display:none}
+.job-cvs>summary::after,.job-cvs>summary::before{display:none}
+.job-cvs summary span{font-size:18px;line-height:1}
+.job-cvs[open] summary span{transform:rotate(45deg)}
+.job-cvs nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));gap:5px;padding:4px 0}
+.job-cvs nav a{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:600;padding:8px;gap:5px;background:#f1f7fb;color:#104d71;border-radius:4px;text-decoration:none}
+.job-cvs nav a:hover,.job-cvs nav a:focus-visible{color:white;background:#155270}
+.job-cvs nav small{font-size:10px}
+.job-cvs summary:focus-visible{outline:2px solid #135778;outline-offset:2px}
+</style></head>
 <body>
 <a class="skip" href="#main-content">Skip to main content</a>
 <header class="mast"><nav class="wrap" aria-label="Main"><a class="brand" href="index.html" aria-label="Devis Saputra home"><svg width="37" height="34" viewBox="0 0 37 34" aria-hidden="true"><path d="M1 3h6c6 0 9 3 11 5v24c-3-3-6-4-11-4H1Z" fill="#143960"></path><path d="M21 8 36 1v24l-15 7Z" fill="#107565"></path><path d="m25 13 7-3m-7 9 7-3" stroke="white" stroke-width="2"></path></svg><span>Devis Saputra</span></a>
@@ -59,7 +71,15 @@
         <a href="assets/cv/Devis_Wawan_Saputra_Academic_CV.pdf">Academic CV <small>PDF</small></a>
         <a href="assets/cv/Devis_Wawan_Saputra_Working_CV.pdf">Professional CV <small>PDF</small></a>
         <a href="lebenslauf.html" lang="de" hreflang="de">Lebenslauf</a>
-      </div><div class="links profiles"><a href="#portfolio">Portfolio</a><a href="mailto:devis.saputra@gmail.com">Email</a><a href="https://scholar.google.com/citations?user=EB5_ZRMAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a><a href="https://orcid.org/0000-0002-7133-9410">ORCID</a><a href="https://github.com/devissaputra/">GitHub</a><a href="https://www.linkedin.com/in/devissaputra/">LinkedIn</a></div></div><figure class="experiment" aria-labelledby="research-profile-heading">
+      </div><details class="job-cvs" id="job-cvs">
+<summary>CVs by role and language <span aria-hidden="true">+</span></summary>
+<nav aria-label="Professional CV downloads">
+<a href="assets/cv/Devis_Saputra_Learning_Development.pdf">Learning &amp; Development <small>PDF</small></a>
+<a href="assets/cv/Devis_Saputra_Instructional_Design.pdf">Instructional Design <small>PDF</small></a>
+<a href="assets/cv/Devis_Saputra_AI_in_Education.pdf">AI in Education <small>PDF</small></a>
+<a href="assets/cv/Devis_Saputra_Lebenslauf_Beruf.pdf" lang="de" hreflang="de">Beruflicher Lebenslauf <small>PDF</small></a>
+</nav></details>
+<div class="links profiles"><a href="#portfolio">Portfolio</a><a href="mailto:devis.saputra@gmail.com">Email</a><a href="https://scholar.google.com/citations?user=EB5_ZRMAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a><a href="https://orcid.org/0000-0002-7133-9410">ORCID</a><a href="https://github.com/devissaputra/">GitHub</a><a href="https://www.linkedin.com/in/devissaputra/">LinkedIn</a></div></div><figure class="experiment" aria-labelledby="research-profile-heading">
       <div class="label">Knowledge tracing · ASSISTments 2015</div>
       <h2 id="research-profile-heading">How does more history change the ranking?</h2>
       <fieldset>

@@ -89,7 +89,7 @@ h1,h2,h3,h4,h5,h6{font-family:var(--serif)}
 <style>
 :root{--ink:#1e3041;--blue:#085fa5;--red:#152f48}
 .toolbar{max-width:662px;padding-inline:0;flex-wrap:wrap}
-.toolbar div{display:flex;gap:8px;align-items:center}
+.toolbar div{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:12px}
 .toolbar .pdf{background:#155774;color:white;border-radius:5px;padding:6px 11px}
 .toolbar button{border:1px solid var(--line);background:white;color:var(--blue)}
 header{border-color:#08685f}.subtitle,h3{color:#08685f}
@@ -111,7 +111,7 @@ p,ul{margin:2pt 0 3pt}li{margin-bottom:1pt}.meta,.links,.note{font-size:9.5pt;li
 a{text-decoration:none}.sheet+.sheet{break-before:page}.sheet>h2:first-child{margin-top:0}
 }
 </style></head><body>
-<nav class="toolbar" aria-label="Lebenslauf"><a href="index.html#summary">← Zum Portfolio</a><div><a class="pdf" href="assets/cv/Devis_Wawan_Saputra_Lebenslauf.pdf" download>PDF herunterladen</a><button type="button" onclick="window.print()">Drucken</button></div></nav>
+<nav class="toolbar" aria-label="Lebenslauf"><a href="index.html#summary">← Zum Portfolio</a><div><a class="pdf" href="assets/cv/Devis_Wawan_Saputra_Lebenslauf.pdf" download>Akademisch (PDF)</a><a href="assets/cv/Devis_Saputra_Lebenslauf_Beruf.pdf" download>Beruflich (PDF)</a><button type="button" onclick="window.print()">Drucken</button></div></nav>
 <main class="page"><div class="sheet"><header id="abschnitt-2">
 <div class="name"><h1>Devis Wawan Saputra</h1><span class="tag">Akademischer Lebenslauf</span></div>
 <p class="subtitle">KI in der Bildung   ·   Learning Analytics   ·   Instructional Design</p>
@@ -119,24 +119,24 @@ a{text-decoration:none}.sheet+.sheet{break-before:page}.sheet>h2:first-child{mar
 <p class="meta"><a href="https://devissaputra.github.io/">Portfolio</a>      <a href="https://orcid.org/0000-0002-7133-9410">ORCID</a>      <a href="https://scholar.google.com/citations?user=EB5_ZRMAAAAJ&amp;hl=en">Google Scholar</a>      <a href="https://github.com/devissaputra">GitHub</a>      <a href="https://www.linkedin.com/in/devissaputra">LinkedIn</a></p>
 </header>
 <h2 id="abschnitt-1">Forschungsschwerpunkt</h2>
-<p>Was können Lehrende aus digitalen Lernspuren schließen? Diese Frage beschäftigt mich seit meiner Arbeit am Institut Teknologi Del und in der betrieblichen Weiterbildung bei Suitmedia. Ich untersuche, wie frühere Antworten die Vorhersagen von Lernmodellen beeinflussen und wie frühe Abgaben mit dem späteren Kurserfolg zusammenhängen.</p>
+<p>Bei der Betreuung von Abschlussprojekten konnte ich Studierende nach den Gründen für ihre Entwurfsentscheidungen fragen. Der Zeitstempel einer Abgabe verrät darüber wenig. Heute untersuche ich, wie Lernplattformdaten Vorhersagen beeinflussen und wann KI-Assistenten bei Lehrenden nachfragen sollten.</p>
 <h2 id="abschnitt-6">Wissenschaftliche Preprints</h2>
-<p class="note">Beide Arbeiten sind auf arXiv in Alleinautorschaft erschienen und bislang nicht begutachtet.</p>
+<p class="note">Beide Preprints habe ich als alleiniger Autor auf arXiv veröffentlicht. Sie wurden bislang nicht begutachtet.</p>
 <p><strong>Saputra, D. W.</strong> (2026). When Knowledge-Tracing Rankings Depend on Available History: A Source-Correction and Matched-Information Audit on ASSISTments 2009 and 2015.</p>
 <p class="links"><a href="https://arxiv.org/abs/2611.32489">arXiv:2611.32489</a><strong>      </strong><a href="https://github.com/devissaputra/knowledge_tracing_benchmark">Code und Ergebnisse</a><strong>      </strong><a href="https://github.com/devissaputra/knowledge_tracing_benchmark/blob/main/docs/evidence-2026-12-18.md">Nachweise zu den Kennzahlen</a></p>
 <ul>
 <li>Beim Vergleich der korrigierten Originaldaten von 2009 mit einer aufbereiteten Fassung unterschieden sich die Abfolgen von Kompetenzen und Antworten bei 817 von 4.148 Lernenden.</li>
-<li>Für 2015 verglich ich drei Modelle anhand derselben 20.592 Antworten von 582 Lernenden. Bei einer vorherigen Antwort lag das Zählmodell vor dem GRU-Modell. Bei bis zu 20 Antworten kehrte sich die Rangfolge um. Die logistische Regression mit Berücksichtigung der Reihenfolge erzielte dann den niedrigsten Brier-Score (0,17389 gegenüber 0,17514 beim GRU-Modell).</li>
+<li>Im Datensatz von 2015 verglich ich drei Modelle anhand derselben 20.592 Testantworten von 582 Lernenden. Bei einer vorherigen Antwort lag das Zählmodell vor dem GRU-Modell. Bei bis zu 20 Antworten kehrte sich die Rangfolge um. Die logistische Regression mit Berücksichtigung der Reihenfolge erzielte dann den niedrigsten Brier-Score (0,17389 gegenüber 0,17514 beim GRU-Modell).</li>
 </ul>
 <p><strong>Saputra, D. W.</strong> (2026). Early Assessment Submission and Subsequent Course Outcome: A Day-30 Landmark Observational Analysis of OULAD with Explicit Weighting Diagnostics.</p>
 <p class="links"><a href="https://arxiv.org/abs/2611.27005">arXiv:2611.27005</a><strong>      </strong><a href="https://github.com/devissaputra/causal_learning_analytics">Code und Ergebnisse</a><strong>      </strong><a href="https://github.com/devissaputra/causal_learning_analytics/blob/main/docs/evidence-2026-12-18.md">Nachweise zu den Kennzahlen</a></p>
 <ul>
-<li>Am 30. Kurstag hatten 1.624 von 1.820 untersuchten Studierenden im Kurs CCC/2014J der Open University mindestens eine Aufgabe eingereicht. Die übrigen 196 hatten noch keine abgegeben.</li>
+<li>Am 30. Tag des Kurses CCC/2014J der Open University erfüllten 1.983 Studierende die Auswahlkriterien. Von den 1.820 in die Analyse einbezogenen Personen hatten 1.624 eine Aufgabe abgegeben und 196 noch keine.</li>
 <li>Nach inverser Wahrscheinlichkeitsgewichtung lag die Bestehensquote in der ersten Gruppe um 38,6 Prozentpunkte höher (95-%-Bootstrap-Intervall von 32,4 bis 44,5). Verbleibende Gruppenunterschiede und eine effektive Stichprobengröße von rund 510 erlauben keinen kausalen Schluss.</li>
 </ul>
 <h2 id="promotion">Laufende Forschung und geplante Promotion</h2>
 <h3>Wann sollte ein KI-Assistent bei Lehrenden nachfragen?</h3>
-<p>In einem laufenden Kooperationsprojekt testete ich drei Varianten eines KI-Assistenten mit jeweils 64 synthetischen Fragen zu Daten der Open University (192 Durchläufe). Ich möchte untersuchen, wie Lehrende mehrdeutige Fragen wie „War die Studentin aktiv?“ beurteilen und ob Rückfragen ihnen helfen, den Unterstützungsbedarf einzuschätzen. <a href="https://devissaputra.github.io/aieducation.html#next-study">Studiendesign</a></p>
+<p>Im laufenden Projekt verglich ich zwei Ansätze mit Sprachmodellen mit einem regelbasierten System (64 synthetische Fragen, 192 Durchläufe). Helfen Rückfragen zum Begriff „aktiv“ dabei, Förderbedarf zu erkennen? Ich plane, die Entscheidungsqualität, die benötigte Zeit und die Urteilssicherheit mit und ohne Assistenz zu vergleichen. <a href="https://devissaputra.github.io/aieducation.html#next-study">Studiendesign</a></p>
 <h2 id="abschnitt-3">Studium</h2>
 <h3>Master of Business Administration (MBA), International Business <span>10/2012 – 06/2014</span></h3>
 <p>Hochschule für angewandte Wissenschaften Würzburg-Schweinfurt (FHWS, heute THWS). Abschlussnote 1,8.</p>
@@ -150,14 +150,14 @@ a{text-decoration:none}.sheet+.sheet{break-before:page}.sheet>h2:first-child{mar
 <p class="note">Laguboti, Indonesien</p>
 <h3 id="abschnitt-5">Leiter des Studiengangs Engineering Management <span>11/2017 – 05/2021</span></h3>
 <ul>
-<li>Parallel zur Lehre leitete ich die Überarbeitung des Curriculums für 2019 bis 2024. Mit acht Lehrenden verteilte ich über 40 Lehrveranstaltungen (144 indonesische Leistungspunkte, SKS) auf acht Semester. Dabei bezogen wir Rückmeldungen von Alumni und Unternehmen ein.</li>
-<li>Ich stimmte die Prüfungen auf die Lernziele ab und legte das Curriculum dem akademischen Senat zur Genehmigung vor. <a href="https://devissaputra.github.io/assets/report/8_Devis_EM_Curriculum_Handbook_and_System_Mapping.pdf">Curriculum und Prüfungsplanung</a></li>
+<li>Leitung der Curriculumrevision für 2019 bis 2024. Gemeinsam mit acht Lehrenden ordnete ich über 40 Lehrveranstaltungen mit 144 indonesischen Leistungspunkten (SKS) acht Semestern zu. Rückmeldungen aus der Industrie und von Absolventen flossen in die Planung ein.</li>
+<li>Abstimmung der Prüfungen auf die Lernziele und Vorlage des Curriculums beim akademischen Senat zur Genehmigung. <a href="https://devissaputra.github.io/assets/report/8_Devis_EM_Curriculum_Handbook_and_System_Mapping.pdf">Curriculum und Prüfungsplanung</a></li>
 </ul>
 <h3>Dozent für Engineering Management <span>05/2016 – 06/2023</span></h3>
 <ul>
-<li>Ich lehrte Ingenieurökonomie, Entrepreneurship und Systemdenken und betreute mehr als 50 Bachelorarbeiten und Abschlussprojekte mit regelmäßigen Besprechungen und schriftlichem Feedback.</li>
-<li>Sieben Jahre lang leitete ich das Praktikumsprogramm. Als Mitautor verfasste ich ein Handbuch für Abschlussprojekte und ein Fachbuch über Betriebspraktika. <a href="https://devissaputra.github.io/assets/report/13_Devis_Buku_Pedoman_Capstone_FS.pdf">Projekthandbuch</a></li>
-<li>Für das Lehrlabor Astra Lean Production System entwickelte ich Übungen, mit denen jährlich etwa 30 bis 60 Studierende Methoden der schlanken Produktion erprobten.</li>
+<li>Lehre in Ingenieurökonomie, Entrepreneurship und Systemdenken. Betreuung von mehr als 50 Bachelorarbeiten und Abschlussprojekten mit regelmäßigen Besprechungen und schriftlichem Feedback.</li>
+<li>Sieben Jahre Leitung des Praktikumsprogramms. Mitautor eines Fachbuchs über Betriebspraktika und eines Handbuchs für Abschlussprojekte. <a href="https://devissaputra.github.io/assets/report/13_Devis_Buku_Pedoman_Capstone_FS.pdf">Projekthandbuch</a></li>
+<li>Übungen im Lehrlabor Astra Lean Production System für jährlich 30 bis 60 Studierende. Beteiligung an der Lehre im Pre-Master-Programm mit der Universität Amsterdam. <a href="https://devissaputra.github.io/learningdevelopment.html#premaster">Prüfungskonzept</a></li>
 </ul>
 <h2 id="abschnitt-12">Weitere eigene Studien zur KI in der Bildung</h2>
 <h3>Studienabbruchrisiko bei der Einschreibung · UCI 697<a href="https://github.com/devissaputra/responsible_aied_evaluation">Projekt auf GitHub</a></h3>
@@ -168,12 +168,12 @@ a{text-decoration:none}.sheet+.sheet{break-before:page}.sheet>h2:first-child{mar
 <p>Ich ergänzte 884 Fragen für die BM25-Suche um jeweils eine falsche Antwort (2.652 Kombinationen). Der mittlere reziproke Rang lag bei 0,9433 gegenüber 0,9472 für die Frage allein.</p>
 <h2 id="beruf">Berufserfahrung</h2>
 <h3>Freiberuflicher Lernberater und unabhängiger Forscher <span>seit 01/2025</span></h3>
-<p>Ich erstelle Kompetenzprofile, Einarbeitungsunterlagen und Prüfungspläne. Für meine Forschung nutze ich öffentlich zugängliche Bildungsdaten. <a href="https://devissaputra.github.io/aieducation.html">Forschungsportfolio</a></p>
+<p>Entwicklung von Kompetenzprofilen, Arbeitshilfen und Prüfungsplänen. Untersuchung des Umgangs von KI-Assistenten mit fehlenden Angaben und mehrdeutigen Fragen. <a href="https://devissaputra.github.io/aieducation.html">Forschungsportfolio</a></p>
 <h3>Learning and Development Manager · Suitmedia <span>02/2023 – 08/2024</span></h3>
 <p class="note">Jakarta, Indonesien (remote). Bis Juni 2023 parallel zur Lehrtätigkeit.</p>
 <ul>
-<li>Ich leitete ein vierköpfiges Team, das 120 SCORM-Kurse für rund 100 neue Mitarbeitende auf Rocketversity (Moodle) entwickelte. Mit 15 Teams ermittelte ich den Lernbedarf und plante Lernpfade.</li>
-<li>Mit dem Entwicklungsteam koordinierte ich die Einführung von xAPI. <a href="https://devissaputra.github.io/assets/report/1_Devis_Rocketversity_LMS_Case_Study.pdf">Fallstudie zu Rocketversity</a></li>
+<li>Leitung eines vierköpfigen Teams, das 120 SCORM-Kurse für rund 100 neue Mitarbeitende auf der Moodle-Plattform Rocketversity entwickelte. Bedarfsanalyse und Lernpfadplanung mit 15 Teams.</li>
+<li>Koordination der Einführung von xAPI mit dem Entwicklungsteam. <a href="https://devissaputra.github.io/assets/report/1_Devis_Rocketversity_LMS_Case_Study.pdf">Fallstudie zu Rocketversity</a></li>
 </ul>
 <h3>Programmmanager · Summit Institute for Development <span>05/2015 – 10/2015</span></h3>
 <p class="note">Health Technology Initiative, Mataram, Indonesien</p>
@@ -182,7 +182,7 @@ a{text-decoration:none}.sheet+.sheet{break-before:page}.sheet>h2:first-child{mar
 <li>Wir vereinheitlichten die Dateneingabe und teilten große Formulare auf. Die meisten überarbeiteten Formulare waren im Feldtest in weniger als zehn Sekunden geladen.</li>
 </ul>
 <h3>Entwicklungsingenieur · PT Cipta Srigati Lestari <span>02/2011 – 08/2011</span></h3>
-<p>In Jakarta entwickelte ich Java-Anwendungen zur Optimierung der Lieferkettenplanung.</p>
+<p>Entwicklung von Java-Anwendungen für die Lieferkettenplanung in Jakarta, Indonesien.</p>
 </div><div class="sheet">
 <h2 id="abschnitt-9">Begutachtete Zeitschriftenartikel und Konferenzbeiträge</h2>
 <p class="cite">Silalahi, F. T. R., <strong>Saputra, D. W.</strong>, Panjaitan, G., Butar-Butar, M., &amp; Manurung, N. M. (2023). Influencing student choice: A case study of a boarding private university in Indonesia. In <em>Proceedings of the International Conference of Economics, Business, and Entrepreneur (ICEBE 2022)</em> (S. 429–443). Atlantis Press. <a href="https://doi.org/10.2991/978-2-38476-064-0_46">doi.org/10.2991/978-2-38476-064-0_46</a></p>
@@ -191,7 +191,7 @@ a{text-decoration:none}.sheet+.sheet{break-before:page}.sheet>h2:first-child{mar
 <p class="cite">Siboro, B. A. H., Sinaga, R. H. M., &amp; <strong>Simanjuntak, D. W. S.</strong> (2019). Rancang bangun alat pengering andaliman dengan menggunakan metode Quality Function Deployment (QFD) [<strong>Entwurf und Bau eines Andaliman-Trockners mit Quality Function Deployment</strong>]. <em>Jurnal Sains dan Teknologi, 19</em>(2), 133–140. <a href="https://doi.org/10.36275/stsp.v19i2.210">doi.org/10.36275/stsp.v19i2.210</a></p>
 <p class="cite">Tampubolon, S. L., <strong>Simanjuntak, D. W. S.</strong>, &amp; Simanjuntak, M. (2019). Analisis kepuasan wisatawan terhadap atribut wisata menggunakan metode CSI dan IPA pada wisata pemandian di Kabupaten Tapanuli Utara [<strong>Zufriedenheit der Gäste mit den Badeanlagen im Bezirk Nord-Tapanuli anhand der Verfahren CSI und IPA</strong>]. <em>Jurnal Sains dan Teknologi, 19</em>(2), 141–151. <a href="https://doi.org/10.36275/stsp.v19i2.216">doi.org/10.36275/stsp.v19i2.216</a></p>
 <p class="cite">Sinaga, R. H. M., &amp; <strong>Saputra, D. W.</strong> (2019). Performance investigation of geothermal power plant based on exergy and exergoeconomic analyses (case study: Sarulla Geothermal Power Plant). <em>IOP Conference Series: Materials Science and Engineering, 546</em>, 072006. <a href="https://doi.org/10.1088/1757-899X/546/7/072006">doi.org/10.1088/1757-899X/546/7/072006</a></p>
-<p class="note">Ich veröffentliche auch als Devis Wawan Saputra Simanjuntak und Devis Simanjuntak.</p>
+<p class="note">Weitere Namensformen in Veröffentlichungen sind Devis Wawan Saputra Simanjuntak und Devis Simanjuntak.</p>
 <h2 id="abschnitt-10">Bücher und Lehrmaterialien</h2>
 <p class="cite"><strong>Saputra, D. W.</strong>, Siboro, B. A. H., &amp; Sinaga, C. (2022). <em>Metodologi pelaksanaan kerja praktik di bidang Manajemen Rekayasa</em> [<strong>Betriebspraktika im Engineering Management</strong>]. Feniks Muda Sejahtera. ISBN 978-623-5950-74-7.</p>
 <p class="cite">Siboro, B., Manik, Y., Pardede, S., Panjaitan, O., Siahaan, M., Simamora, E., Sinaga, R. H., <strong>Simanjuntak, D.</strong>, Stevanus, G., &amp; Sihombing, E. I. (2022). <em>Peningkatan nilai andaliman: Rantai pasok, produk turunan, dan teknologi tepat guna</em> [<strong>Wertsteigerung von Andaliman durch Lieferketten, Folgeprodukte und angepasste Technologien</strong>]. Kanisius. <a href="https://bintangpusnas.perpusnas.go.id/konten/BK65647/peningkatan-nilai-andaliman-rantai-pasok-produk-turunan-dan-teknologi-tepat-guna">ISBN 978-979-21-7351-2</a>.</p>
