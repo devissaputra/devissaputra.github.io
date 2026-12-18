@@ -25,6 +25,17 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/portfolio.css?v=20261218-cases">
+<style>
+#portfolio nav{margin:5px 0 13px;gap:3px 20px;font-size:14px}
+#portfolio .areas3 h3{font-size:19px;color:var(--accent)}
+#portfolio .areas3 h4{font-size:17px;letter-spacing:-.015em}
+.proposal{margin-top:15px;padding:2px 14px;background:#f2f7fb;border:0;border-radius:5px}
+.proposal p{margin:0 0 7px;max-width:88ch}
+@media(max-width:800px){
+ #portfolio nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
+ #portfolio .areas3 .label{margin-top:6px}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main-content">Skip to main content</a>
@@ -47,7 +58,7 @@
         <a href="assets/cv/Devis_Wawan_Saputra_Academic_CV.pdf">Academic CV <small>PDF</small></a>
         <a href="assets/cv/Devis_Wawan_Saputra_Working_CV.pdf">Professional CV <small>PDF</small></a>
         <a href="lebenslauf.html" lang="de" hreflang="de">Lebenslauf</a>
-      </div><div class="links profiles"><a href="mailto:devis.saputra@gmail.com">Email</a><a href="https://scholar.google.com/citations?user=EB5_ZRMAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a><a href="https://orcid.org/0000-0002-7133-9410">ORCID</a><a href="https://github.com/devissaputra/">GitHub</a><a href="https://www.linkedin.com/in/devissaputra/">LinkedIn</a></div></div><figure class="experiment" aria-labelledby="research-profile-heading">
+      </div><div class="links profiles"><a href="#portfolio">Portfolio</a><a href="mailto:devis.saputra@gmail.com">Email</a><a href="https://scholar.google.com/citations?user=EB5_ZRMAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a><a href="https://orcid.org/0000-0002-7133-9410">ORCID</a><a href="https://github.com/devissaputra/">GitHub</a><a href="https://www.linkedin.com/in/devissaputra/">LinkedIn</a></div></div><figure class="experiment" aria-labelledby="research-profile-heading">
       <div class="label">Knowledge tracing · ASSISTments 2015</div>
       <h2 id="research-profile-heading">How does more history change the ranking?</h2>
       <fieldset>
@@ -66,21 +77,37 @@
         </div>
       </fieldset>
       <figcaption><a href="aieducation.html#knowledge_tracing_benchmark">Study</a> · 20,592 test responses · <a href="https://github.com/devissaputra/knowledge_tracing_benchmark/blob/853425262ab7ae37ba861627aa422d8668fc200a/results/matched_history_budget_2026.json">Results</a> · <a href="https://arxiv.org/abs/2611.32489">Preprint</a></figcaption>
-    </figure></section><section id="portfolio" class="areas3" aria-label="Selected work">
- <article id="featured-research"><h2 id="featured-research-heading">AI in education</h2><div class="label">Learning analytics · OULAD</div>
- <h3>What can we infer from an early submission?</h3>
+    </figure></section>
+<section id="portfolio" aria-labelledby="portfolio-title">
+ <h2 id="portfolio-title">Portfolio</h2>
+ <nav class="links" aria-label="Portfolio categories">
+  <a href="aieducation.html">AI in education</a>
+  <a href="instructionaldesign.html">Instructional design</a>
+  <a href="learningdevelopment.html">Learning &amp; development</a>
+  <a href="research.html">Earlier research</a>
+  <a href="aiengineering.html">AI engineering</a>
+  <a href="systemsengineering.html">Systems engineering</a>
+ </nav>
+ <div class="areas3">
+ <article id="featured-research"><h3 id="featured-research-heading">AI in education</h3><div class="label">Learning analytics · OULAD</div>
+ <h4>What can we infer from an early submission?</h4>
  <p>Early submitters had a higher adjusted pass rate in a study of 1,820 learners. I examined why that gap alone cannot justify an earlier deadline.</p>
  <a href="aieducation.html#causal_learning_analytics">Examine the day-30 study →</a></article>
- <article id="design"><h2 id="ld-head">Instructional design</h2><div class="label">Institut Teknologi Del</div>
- <h3>How do you assess individual reasoning in a team?</h3>
+ <article id="design"><h3 id="ld-head">Instructional design</h3><div class="label">Institut Teknologi Del</div>
+ <h4>How do you assess individual reasoning in a team?</h4>
  <p>I co-authored a 17-week capstone handbook. A worked example shows how I would assess a student’s choice between two designs.</p>
  <a href="instructionaldesign.html#assessment">Try the capstone rubric →</a></article>
- <article><h2>Learning &amp; development</h2><div class="label">Suitmedia · Rocketversity</div>
- <h3>One onboarding program across departments</h3>
+ <article><h3>Learning &amp; development</h3><div class="label">Suitmedia · Rocketversity</div>
+ <h4>One onboarding program across departments</h4>
  <p>I led a four-person team that developed 120 SCORM courses for about 100 new hires. I propose a follow-up task to check how new hires apply what they learned.</p>
  <a href="learningdevelopment.html#rocketversity">Explore Rocketversity →</a></article>
- </section>
- <section class="connect"><h2>When should an AI assistant ask for clarification?</h2><p>A teacher asks whether a student was active early in a course. A login, a submission and a contribution to a discussion each tell a different story. I want to test when an assistant should calculate an answer, clarify the question or explain what evidence is missing.</p><div class="links"><a href="aieducation.html#next-study">Proposed study</a> <a href="aieducation.html">AI in education studies</a> <a href="learningdevelopment.html#lnd-research-bundles">Workplace learning studies</a> <a href="research.html">Earlier research</a> <a href="aiengineering.html">AI engineering</a> <a href="systemsengineering.html">Systems engineering</a></div></section><section class="block" id="publications">
+ </div>
+</section>
+<details class="proposal"><summary>Proposed study · When should an AI assistant ask for clarification?</summary>
+ <p>A teacher asks whether a student was active early in a course. A login, a submission and a contribution to a discussion each tell a different story. I want to test when an assistant should calculate an answer, clarify the question or explain what evidence is missing.</p>
+ <a href="aieducation.html#next-study">Read the proposed study →</a>
+</details>
+<section class="block" id="publications">
     <h2>Publications</h2>
     <details id="working-papers-2026" open=""><summary>Preprints on arXiv (2)</summary>
 <ul class="citation-list">
