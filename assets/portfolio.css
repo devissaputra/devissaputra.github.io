@@ -106,7 +106,7 @@ footer details{font-size:14px;color:var(--quiet)}
   .wrap{max-width:660px}
   .intro,.competence-compact-grid{grid-template-columns:minmax(0,1fr)}
   .mast nav{display:grid;grid-template-columns:auto repeat(3,1fr);gap:0 10px;padding-block:3px}
-  .mast .brand{grid-row:span 2}
+  .mast .brand{grid-row:span 3}
   .mast .brand span{display:none}
   .mast a{padding:6px 0}
   .work-compact-head,.education-compact-head{flex-direction:column}
