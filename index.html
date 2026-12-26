@@ -51,26 +51,26 @@
 </style>
 <style>
 /* Homepage portfolio navigation */
-.intro .bio .profile-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:15px 0 9px}
-.profile-actions a{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:44px;padding:10px 15px;border:1px solid #143960;border-radius:6px;text-decoration:none;font-size:14px;font-weight:700;line-height:1.3}
+.intro .bio .profile-actions{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0 4px}
+.profile-actions a{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;padding:6px 11px;border:1px solid #143960;border-radius:6px;text-decoration:none;font-size:14px;font-weight:700;line-height:1.3}
 .profile-actions .portfolio-action{background:#143960;color:#fff;box-shadow:0 2px 6px #14396020}
 .profile-actions .portfolio-action:hover,.profile-actions .portfolio-action:focus-visible{background:#096956;border-color:#096956;color:#fff}
 .profile-actions .portfolio-action span{font-size:19px;line-height:1}
 .profile-actions .cv-action{color:#143960;background:#fff;border-color:#b2c5d4}
 .profile-actions .cv-action:hover,.profile-actions .cv-action:focus-visible{background:#edf4fa;border-color:#143960}
 .intro .bio .profiles{gap:2px 12px;margin-top:0}
-#portfolio{padding-top:15px;margin-top:7px;scroll-margin-top:22px}
+#portfolio{padding-top:0;margin-top:0;scroll-margin-top:12px}
 #portfolio:target #portfolio-title{color:#11569a}
-#portfolio nav.portfolio-categories{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:10px 0 24px}
-#portfolio .portfolio-categories a{--category-ink:#143960;--category-bg:#eef4fa;--category-border:#b7cbdc;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:12px;min-height:98px;padding:13px 13px 10px;border:1px solid var(--category-border);border-top:3px solid var(--category-ink);border-radius:7px;background:var(--category-bg);color:var(--category-ink);text-decoration:none;font-size:14px;font-weight:700;line-height:1.32;transition:background .15s,color .15s,border-color .15s}
+#portfolio nav.portfolio-categories{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:4px 0 8px}
+#portfolio .portfolio-categories a{--category-ink:#143960;--category-bg:#eef4fa;--category-border:#b7cbdc;display:flex;flex-direction:row;justify-content:space-between;align-items:center;gap:4px;min-height:40px;padding:5px 8px;border:1px solid var(--category-border);border-top:2px solid var(--category-ink);border-radius:4px;background:var(--category-bg);color:var(--category-ink);text-decoration:none;font-size:14px;font-weight:700;line-height:1.32;transition:background .15s,color .15s,border-color .15s}
 #portfolio .portfolio-categories a:nth-child(2){--category-ink:#096956;--category-bg:#edf6f2;--category-border:#b5d1c8}
 #portfolio .portfolio-categories a:nth-child(3){--category-ink:#805018;--category-bg:#faf3e8;--category-border:#ddcaaa}
 #portfolio .portfolio-categories a:nth-child(4){--category-ink:#514386;--category-bg:#f3f0f9;--category-border:#cec4e2}
 #portfolio .portfolio-categories a:nth-child(5){--category-ink:#315665;--category-bg:#edf4f5;--category-border:#bdd0d5}
 #portfolio .portfolio-categories a:hover,#portfolio .portfolio-categories a:focus-visible{background:var(--category-ink);color:#fff;border-color:var(--category-ink)}
-#portfolio .portfolio-categories a .category-arrow{align-self:flex-end;font-size:18px;line-height:1;font-weight:500}
-@media(max-width:800px){#portfolio nav.portfolio-categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}#portfolio .portfolio-categories a{min-height:70px;gap:6px}#portfolio .portfolio-categories a:last-child{grid-column:1/-1}}
-@media(max-width:340px){#portfolio nav.portfolio-categories{grid-template-columns:1fr}#portfolio .portfolio-categories a{flex-direction:row;align-items:center;min-height:52px}#portfolio .portfolio-categories a .category-arrow{align-self:center}}
+#portfolio .portfolio-categories a .category-arrow{align-self:center;flex-shrink:0;font-size:14px;line-height:1;font-weight:500}
+@media(max-width:800px){#portfolio nav.portfolio-categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}#portfolio .portfolio-categories a{min-height:44px;gap:4px}#portfolio .portfolio-categories a:last-child{grid-column:1/-1}}
+@media(max-width:340px){#portfolio nav.portfolio-categories{grid-template-columns:1fr}#portfolio .portfolio-categories a{flex-direction:row;align-items:center;min-height:44px}#portfolio .portfolio-categories a .category-arrow{align-self:center}}
 @media(prefers-reduced-motion:reduce){#portfolio .portfolio-categories a{transition:none}}
 @media print{.profile-actions .portfolio-action{color:#143960;background:white;box-shadow:none}#portfolio .portfolio-categories a{min-height:0}}
 </style>
@@ -119,11 +119,11 @@
 <section id="portfolio" aria-labelledby="portfolio-title">
  <h2 id="portfolio-title">Portfolio</h2>
  <nav class="portfolio-categories" aria-label="Portfolio categories">
-  <a href="aieducation.html"><span>AI in education</span><span class="category-arrow" aria-hidden="true">↗</span></a>
-  <a href="instructionaldesign.html"><span>Instructional design</span><span class="category-arrow" aria-hidden="true">↗</span></a>
-  <a href="learningdevelopment.html"><span>Learning &amp; development</span><span class="category-arrow" aria-hidden="true">↗</span></a>
-  <a href="aiengineering.html"><span>AI engineering</span><span class="category-arrow" aria-hidden="true">↗</span></a>
-  <a href="systemsengineering.html"><span>Systems engineering</span><span class="category-arrow" aria-hidden="true">↗</span></a>
+  <a href="aieducation.html"><span>AI in education</span><span class="category-arrow" aria-hidden="true">→</span></a>
+  <a href="instructionaldesign.html"><span>Instructional design</span><span class="category-arrow" aria-hidden="true">→</span></a>
+  <a href="learningdevelopment.html"><span>Learning &amp; development</span><span class="category-arrow" aria-hidden="true">→</span></a>
+  <a href="aiengineering.html"><span>AI engineering</span><span class="category-arrow" aria-hidden="true">→</span></a>
+  <a href="systemsengineering.html"><span>Systems engineering</span><span class="category-arrow" aria-hidden="true">→</span></a>
  </nav>
  <div class="areas3">
  <article id="featured-research"><h3 id="featured-research-heading">AI in education</h3><div class="label">Preprint · Learning analytics · OULAD</div>
