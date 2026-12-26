@@ -1,0 +1,127 @@
+/* Devis Wawan Saputra | Global academic design system
+   Loads after page-specific styles. Screen-only layout adjustments preserve print layouts. */
+:root {
+  --academic-ink: #172c40;
+  --academic-text: #304456;
+  --academic-muted: #526577;
+  --academic-blue: #174f79;
+  --academic-teal: #096956;
+  --academic-line: #d4dfe7;
+  --academic-surface: #f4f7fa;
+  --academic-paper: #fff;
+  --academic-font: "IBM Plex Sans", Arial, Helvetica, sans-serif;
+  --academic-mono: "IBM Plex Mono", Consolas, monospace;
+  --academic-body: .875rem;
+  --academic-small: .8125rem;
+  --academic-meta: .75rem;
+  --academic-h1: clamp(1.5rem, 2.5vw, 1.75rem);
+  --academic-h2: 1.1875rem;
+  --academic-h3: 1rem;
+  --academic-h4: .875rem;
+  --academic-radius: 4px;
+}
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+::selection { background: #d9e8f3; color: #172c40; }
+@media screen {
+  body:is(.portfolio-page,.academic-cv-page,.evidence-lab-page) {
+    --ink: var(--academic-ink);
+    --blue: var(--academic-blue);
+    --green: var(--academic-teal);
+    --quiet: var(--academic-muted);
+    --muted: var(--academic-muted);
+    --line: var(--academic-line);
+    --sans: var(--academic-font);
+    --serif: var(--academic-font);
+    font-family: var(--academic-font);
+    font-size: var(--academic-body);
+    line-height: 1.55;
+    color: var(--academic-text);
+  }
+  body:is(.portfolio-page,.academic-cv-page,.evidence-lab-page) :is(h1,h2,h3,h4,h5,h6) {
+    font-family: var(--academic-font);
+    color: var(--academic-ink);
+    font-weight: 600;
+    letter-spacing: -.012em;
+    line-height: 1.28;
+  }
+  body:is(.portfolio-page,.academic-cv-page,.evidence-lab-page) h1 { font-size: var(--academic-h1); letter-spacing: -.028em; }
+  body:is(.portfolio-page,.academic-cv-page,.evidence-lab-page) h2 { font-size: var(--academic-h2); }
+  body:is(.portfolio-page,.academic-cv-page,.evidence-lab-page) h3 { font-size: var(--academic-h3); }
+  body:is(.portfolio-page,.academic-cv-page,.evidence-lab-page) :is(h4,h5,h6) { font-size: var(--academic-h4); }
+  body:is(.portfolio-page,.academic-cv-page,.evidence-lab-page) :is(button,input,select,textarea) { font-family: var(--academic-font); }
+  body:is(.portfolio-page,.academic-cv-page,.evidence-lab-page) :is(code,pre,.trace) { font-family: var(--academic-mono); }
+  body:is(.portfolio-page,.academic-cv-page,.evidence-lab-page) :is(table,.entry b,.milestones strong,.ds-facts strong) { font-variant-numeric: tabular-nums; }
+  body:is(.portfolio-page,.academic-cv-page,.evidence-lab-page) :focus-visible { outline: 2px solid #17649a; outline-offset: 3px; }
+  body.portfolio-page { background: var(--academic-paper); }
+  .portfolio-page .wrap {
+    width: min(100%, 940px);
+    padding-inline: clamp(16px, 3.5vw, 30px);
+  }
+  .portfolio-page .mast { background: #fafcfd; border-bottom-color: var(--academic-line); }
+  .portfolio-page .mast nav { min-height: 48px; gap: 0 16px; }
+  .portfolio-page .mast a { font-size: var(--academic-small); padding-block: 7px; }
+  .portfolio-page .mast .brand { font-size: .9375rem; letter-spacing: -.015em; }
+  .portfolio-page .brand svg { width: 25px; height: 25px; }
+  .portfolio-page .mast a[aria-current] { color: var(--academic-blue); text-underline-offset: 5px; }
+  .portfolio-page .intro { padding-block: 17px; gap: 20px; }
+  .portfolio-page .intro h1 { font-size: var(--academic-h1); }
+  .portfolio-page .intro .role { font-size: .9375rem; line-height: 1.35; }
+  .portfolio-page :is(.lead,.opening p,.case .copy,.reading>div,.project-directory li,.contribution,.routes) { font-size: var(--academic-body); line-height: 1.55; }
+  .portfolio-page .opening { padding: 18px 0 9px; }
+  .portfolio-page .opening p { margin: 7px 0; }
+  .portfolio-page :is(.block,footer) { margin-top: 16px; padding-top: 12px; }
+  .portfolio-page .set { margin-top: 16px; }
+  .portfolio-page .set>h2 { font-size: var(--academic-h2); border-top-width: 2px; padding: 9px 0 4px; color: var(--accent); }
+  .portfolio-page .case { padding-block: 12px; }
+  .portfolio-page :is(.case h3,.areas3 h2,.areas3 h3,.experiment h2,.experiment h4,.plan h3,.further h2,.exercise h3,.transfer h4) { font-size: var(--academic-h3); line-height: 1.32; }
+  .portfolio-page :is(.scale,figcaption,.note,.axis,.citation-authors,.citation-venue,.citation-meta,.citation-year,.work-compact-date,.education-compact-date,.smallprint,.case .smallprint,.links,.citation-links,.fields) { font-size: var(--academic-small); line-height: 1.45; }
+  .portfolio-page :is(.label,.ds-status) { font-size: var(--academic-meta); letter-spacing: .055em; }
+  .portfolio-page :is(.experiment,.interval,.connect,.plan,.exercise,.transfer,.artifact img) { border-radius: var(--academic-radius); }
+  .portfolio-page :is(.experiment,.interval,.connect,.plan,.exercise,.transfer) { padding: 12px 14px; }
+  .portfolio-page :is(.flow strong,.milestones strong) { font-size: 1.0625rem; }
+  .portfolio-page :is(.data,table,.data caption,.data th,.data td,th,td) { font-size: var(--academic-small); line-height: 1.45; }
+  .portfolio-page :is(th,td) { padding: 7px 9px; }
+  .portfolio-page thead { background: #eef3f7; }
+  .portfolio-page .translation { font-weight: 700; color: var(--academic-muted); }
+  .portfolio-page #portfolio .areas3 h3 { font-size: var(--academic-h3); }
+  .portfolio-page #portfolio .areas3 h4 { font-size: var(--academic-h4); }
+  .portfolio-page #portfolio .portfolio-categories a { font-size: var(--academic-small); border-radius: var(--academic-radius); padding: 5px 7px; }
+  .portfolio-page .profile-actions a { font-size: var(--academic-small); border-radius: var(--academic-radius); box-shadow: none; }
+  .portfolio-page #doctoral-main .opening { padding: 20px 0 12px; }
+  .portfolio-page #doctoral-main .ds-lead { font-size: var(--academic-body); line-height: 1.55; }
+  .portfolio-page #doctoral-main .ds-section { margin-top: 20px; }
+  .portfolio-page #doctoral-main .ds-section>h2 { padding: 10px 0 6px; }
+  .portfolio-page #doctoral-main :is(.ds-panel,.ds-study) { padding: 12px 14px; border-radius: var(--academic-radius); }
+  .portfolio-page #doctoral-main :is(.ds-panel h3,.ds-study h3) { font-size: var(--academic-h3); line-height: 1.35; }
+  .portfolio-page #doctoral-main .ds-facts strong { font-size: 1.0625rem; }
+  .portfolio-page #doctoral-main .ds-table table { font-size: var(--academic-small); }
+  .portfolio-page #doctoral-main .ds-table :is(th,td) { padding: 7px 9px; font-size: var(--academic-small); }
+  .academic-cv-page h1 { font-size: 1.4375rem; }
+  .academic-cv-page h2 { font-size: 1rem; }
+  .academic-cv-page h3 { font-size: .9375rem; }
+  .academic-cv-page :is(p,li,dd,dt) { font-size: var(--academic-body); }
+  .academic-cv-page .translation { font-weight: 700; color: var(--academic-muted); }
+  .evidence-lab-page { background: var(--academic-surface); }
+  .evidence-lab-page main { max-width: 940px; padding: 20px 22px 40px; }
+  .evidence-lab-page .panel { border-radius: var(--academic-radius); padding: 14px; }
+  .evidence-lab-page .answer { font-size: 1.25rem; }
+  .evidence-lab-page :is(button,textarea,.state) { border-radius: var(--academic-radius); }
+  .evidence-lab-page a { color: var(--academic-blue); }
+}
+@media screen and (max-width: 800px) {
+  .portfolio-page .wrap { max-width: 660px; }
+  .portfolio-page .mast nav { gap: 0 10px; }
+  .portfolio-page .intro { gap: 13px; padding-block: 14px; }
+  .portfolio-page .case { padding-block: 12px; }
+}
+@media screen and (max-width: 560px) {
+  .portfolio-page .mast nav { gap: 0 6px; }
+  .portfolio-page .mast nav a:not(.brand) { font-size: var(--academic-meta); }
+  .portfolio-page .mast .brand svg { width: 22px; }
+  .portfolio-page :is(.experiment,.interval,.connect,.plan,.exercise,.transfer) { padding: 10px 11px; }
+  .portfolio-page :is(th,td) { padding: 6px; }
+  .evidence-lab-page main { padding: 16px 14px 30px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
