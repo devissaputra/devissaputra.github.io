@@ -77,3 +77,28 @@ No HTTP 429 was observed. LinkedIn 999 and Google Scholar 403 indicate access re
 ## Limitations
 
 HTTP 200 establishes observed reachability, not full content authenticity or authorization. The audit did not execute JavaScript-dependent applications or recursively audit third-party websites, authenticate user accounts, send email, or verify each external source's scholarly claims. HEAD checks establish live asset response but do not validate entire file contents (except PDFs with page references, which were opened). Access errors are retained separately; no unverified replacement or broad link deletion was performed.
+
+
+## Follow-up remediation (27 December 2026)
+
+All four inaccessible academic destinations were replaced with independently checked alternatives. The original audit table above is retained as the historical baseline.
+
+| Source | Previously observed status | Replacement | Verification |
+|---|---|---|---|
+| OULAD (Kuzilek et al., 2017) | 503 | https://api.crossref.org/works/10.1038/sdata.2017.171 | HTTP 200; exact DOI, title and authors verified. Bibliographic record, not full text. |
+| Biggs (1996) | 503 | https://teaching.helsinki.fi/system/files/inline-files/Biggs1996_Article_EnhancingTeachingThroughConstr.pdf | HTTP 200; PDF opened, title, author, year and journal verified. |
+| Baldwin and Ford (1988) | 403 | https://eric.ed.gov/?id=EJ371658 | HTTP 200; title, authors, year and ERIC record verified. Bibliographic record, not full text. |
+| ITB undergraduate course paper (2006) | 503 | https://web.archive.org/web/20240910093740/https://informatika.stei.itb.ac.id/~rinaldi.munir/Stmik/2005-2006/Makalah2006/MakalahStmik2006-48.pdf | HTTP 200; five-page PDF opened, title and all three authors verified against the original citation. Updated in both Publications and Research. |
+
+Profile link variants were consolidated to the existing canonical LinkedIn URL (trailing slash) and the existing Google Scholar English-language profile URL (removed the redundant `oi=ao` query parameter), without changing the profile identity.
+
+### Remaining provider access blocks
+
+| URL | Last observed status | Classification |
+|---|---|---|
+| https://www.linkedin.com/in/devissaputra/ | 999 | Provider refused automated retrieval. Both slash variants redirect to the same profile. |
+| https://scholar.google.com/citations?user=EB5_ZRMAAAAJ&hl=en | 403 | Provider refused automated retrieval; simplified query variant also returned 403. |
+
+No academic destination from the previously reported error set remains linked to an inaccessible URL. The two profile destinations remain legitimate intended profile links and are retained. No attempt was made to bypass provider protections. No HTTP 429 was observed.
+
+Changes were committed to main and all seven modified files were fetched back and compared byte-for-byte against the intended source content. This is a targeted remediation, not a fresh full-network crawl; the original full audit totals above remain the historical baseline. Live publication may lag behind the repository commits.
