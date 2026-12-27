@@ -1,0 +1,13 @@
+# Research funding evidence review (27 December 2026)
+
+The public portfolio distinguishes approved awards, authorship of funded research, and related awards under other investigators. Approved values refer to project budgets, not income, disbursements or personal funding totals.
+
+| Record | Evidence and disposition |
+| --- | --- |
+| 2019 Andaliman supply-chain project, IT Del PKM-I | IT Del directory (Rizal Horas Manahan Sinaga) explicitly names Devis Wawan Saputra as leader, IDR 7,500,000 approved. The National Library and regional public library document the related 2022 book and its authorship. No public contract or formal output report establishes that book as a grant deliverable. |
+| 2018 Sarulla geothermal research, national PDP | The same IT Del directory records Rizal Horas Manahan Sinaga as leader and IDR 14,750,000 approved. The 2019 IOP publication names D. W. Saputra as co-author and acknowledges ministry funding. Contractual investigator status not established; no personal award claim. |
+| 2022 Student choice internal grant | The 2023 published ICEBE proceedings paper lists Devis W. Saputra as co-author and acknowledges funding from IT Del LPPM in 2022 (p. 442). Formal award title, budget, lead and investigator appointment not disclosed. |
+| 2019 Taman Eden 100 dryer, IT Del PKM-I | The institutional directory names Benedikta Anna Haulian Siboro as lead, IDR 7,300,000 approved. The government publication index verifies a related dryer paper co-authored by Devis Wawan Saputra Simanjuntak. The grant team appointment and direct grant-output link are not established. Listed as institutional context only. |
+| 2022 Lake Toba sport tourism, IT Del PDP-I | IT Del's Niko Saripson P. Simamora directory records his leadership, IDR 10,000,000 approved. No independent official source verified Devis's role or the reported conference output. Not claimed as his grant; removed from the funding section of the CV. |
+
+Evidence URLs and original title records are linked individually on [Research](grant.html#grant). Exact project start/end dates, contracts, disbursements and formal output registers were not found. The [IT Del grant page](https://dev.del.ac.id/riset/hibah) notes that grant documents are managed by LPPM and its public document section is being completed. DOI access errors through the search service for the dryer paper and geothermal paper were handled via government publication index and publisher PDF respectively. The academic CV's funding section was synchronized; the unverified copyright registration was omitted from that section. No private documents are exposed.
