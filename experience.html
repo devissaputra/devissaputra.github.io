@@ -23,10 +23,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/portfolio.css?v=20261218-cases-grant-nav">
-<link rel="stylesheet" href="assets/global-academic.css?v=20261226-1">
+<link rel="stylesheet" href="assets/global-academic.css?v=20261227-a11y">
 </head>
 <body class="portfolio-page">
-<a class="skip" href="#main-content">Skip to main content</a>
+<a class="skip" href="#main-content" onclick="const target=document.getElementById('main-content'); target.focus({preventScroll:true}); target.scrollIntoView({block:'start'}); return false;">Skip to main content</a>
 <header class="mast"><nav class="wrap" aria-label="Main"><a class="brand" href="index.html" aria-label="Devis Wawan Saputra home"><svg width="37" height="34" viewBox="0 0 37 34" aria-hidden="true"><path d="M1 3h6c6 0 9 3 11 5v24c-3-3-6-4-11-4H1Z" fill="#143960"></path><path d="M21 8 36 1v24l-15 7Z" fill="#107565"></path><path d="m25 13 7-3m-7 9 7-3" stroke="white" stroke-width="2"></path></svg><span>Devis Wawan Saputra</span></a>
 <a href="doctoralstudy.html">Doctoral Plan</a>
 
@@ -37,14 +37,14 @@
 <a href="grant.html">Research</a>
 <a href="index.html#contact">Contact</a>
 </nav></header>
-<main class="wrap" id="main-content">
+<main class="wrap" id="main-content" tabindex="-1">
 <header class="opening">
 <h1>Experience</h1><p>I have worked in engineering, university teaching and workplace learning, leading an academic program and developing learning systems. My current work focuses on AI in education and learning analytics.</p>
 <nav class="links" aria-label="Background"><a href="#work">Academic and Work Experience</a><a href="#education">Education</a><a href="#competence">Competence &amp; Skills</a></nav>
 </header>
 <section id="work" class="block">
 <div class="eyebrow-rule"><h2>Academic and Work Experience</h2></div>
-<div class="work-compact-list" aria-label="Academic and Work Experience">
+<div class="work-compact-list" role="group" aria-label="Academic and Work Experience">
   <article class="work-compact-row">
     <div class="work-compact-head">
       <span class="work-compact-date">January 2025 to present</span>

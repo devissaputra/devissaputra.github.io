@@ -74,10 +74,10 @@
 @media(prefers-reduced-motion:reduce){#portfolio .portfolio-categories a{transition:none}}
 @media print{.profile-actions .portfolio-action{color:#143960;background:white;box-shadow:none}#portfolio .portfolio-categories a{min-height:0}}
 </style>
-<link rel="stylesheet" href="assets/global-academic.css?v=20261226-1">
+<link rel="stylesheet" href="assets/global-academic.css?v=20261227-a11y">
 </head>
 <body class="portfolio-page">
-<a class="skip" href="#main-content">Skip to main content</a>
+<a class="skip" href="#main-content" onclick="const target=document.getElementById('main-content'); target.focus({preventScroll:true}); target.scrollIntoView({block:'start'}); return false;">Skip to main content</a>
 <header class="mast"><nav class="wrap" aria-label="Main"><a class="brand" href="index.html" aria-label="Devis Wawan Saputra home"><svg width="37" height="34" viewBox="0 0 37 34" aria-hidden="true"><path d="M1 3h6c6 0 9 3 11 5v24c-3-3-6-4-11-4H1Z" fill="#143960"></path><path d="M21 8 36 1v24l-15 7Z" fill="#107565"></path><path d="m25 13 7-3m-7 9 7-3" stroke="white" stroke-width="2"></path></svg><span>Devis Wawan Saputra</span></a>
 <a href="doctoralstudy.html">Doctoral Plan</a>
 
@@ -88,7 +88,7 @@
 <a href="grant.html">Research</a>
 <a href="#contact">Contact</a>
 </nav></header>
-<main class="wrap" id="main-content">
+<main class="wrap" id="main-content" tabindex="-1">
 <section id="summary" class="intro" aria-labelledby="name"><div class="bio">
  <h1 id="name">Devis Wawan Saputra</h1>
  <p class="role">AI in Education Researcher <span>|</span> Reliable Machine Learning <span>|</span> Learning Systems</p>
@@ -130,7 +130,7 @@
  <article id="featured-research"><h3 id="featured-research-heading">AI in education</h3><div class="label">Preprint · Learning analytics · OULAD</div>
  <h4>What can we infer from an early submission?</h4>
  <p>Early submitters had a higher adjusted pass rate in a study of 1,820 learners. I examined why that gap alone cannot justify an earlier deadline.</p>
- <div class="citation-links" aria-label="OULAD study evidence"><a href="aieducation.html#causal_learning_analytics">Study</a> · <a href="https://arxiv.org/abs/2611.27005">Preprint</a> · <a href="https://github.com/devissaputra/causal_learning_analytics">Code</a> · <a href="https://github.com/devissaputra/causal_learning_analytics/blob/d00c10624d2b8a8fef10bd5f2680b0555f9eb55c/results/oulad_metrics.json">Results</a></div></article>
+ <div class="citation-links" role="group" aria-label="OULAD study evidence"><a href="aieducation.html#causal_learning_analytics">Study</a> · <a href="https://arxiv.org/abs/2611.27005">Preprint</a> · <a href="https://github.com/devissaputra/causal_learning_analytics">Code</a> · <a href="https://github.com/devissaputra/causal_learning_analytics/blob/d00c10624d2b8a8fef10bd5f2680b0555f9eb55c/results/oulad_metrics.json">Results</a></div></article>
  <article id="design"><h3 id="ld-head">Instructional design</h3><div class="label">Institut Teknologi Del</div>
  <h4>How do you assess individual reasoning in a team?</h4>
  <p>I co-authored the capstone handbook. Follow a week-four requirement through to a prototype test, then try scoring a design decision.</p>

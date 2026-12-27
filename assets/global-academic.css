@@ -135,3 +135,44 @@ body.publications-page .citation-title .translation {
   font-weight: 700;
   color: var(--academic-muted);
 }
+
+
+/* Accessibility refinements: keep desktop type and printed CV unchanged. */
+@media screen {
+  body:is(.portfolio-page,.academic-cv-page,.evidence-lab-page) .skip {
+    position: absolute; left: 12px; top: -200px; z-index: 100;
+    padding: 10px 14px; background: #fff; color: #174f79;
+    font-weight: 600; border: 2px solid #174f79; border-radius: 4px;
+  }
+  body:is(.portfolio-page,.academic-cv-page,.evidence-lab-page) .skip:focus { top: 10px; }
+  body:is(.portfolio-page,.academic-cv-page,.evidence-lab-page) :is(a,button,summary,input,select,textarea,pre[tabindex]):focus-visible {
+    outline: 2px solid #17649a; outline-offset: 3px;
+  }
+  .portfolio-page input:focus-visible + label { outline: 2px solid #17649a; outline-offset: 3px; }
+  .portfolio-page .intro > *, .portfolio-page .experiment, .portfolio-page .profile-actions,
+  .portfolio-page .mast nav > * { min-width: 0; }
+  .portfolio-page .intro .lead, .portfolio-page .intro .fields { overflow-wrap: anywhere; }
+  .academic-cv-page .meta a { display: inline-flex; align-items: center; min-height: 24px; }
+  .academic-cv-page .toolbar :is(a,button) { display: inline-flex; align-items: center; min-height: 44px; }
+}
+@media screen and (max-width: 560px) {
+  .portfolio-page .mast nav { grid-template-columns: 44px repeat(3,minmax(0,1fr)); gap: 2px 6px; }
+  .portfolio-page .mast nav a { box-sizing: border-box; display: flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; text-align: center; overflow-wrap: anywhere; }
+  .portfolio-page .mast .brand { margin: 0; padding: 0; width: 44px; align-self: center; }
+  .portfolio-page .profile-actions { flex-wrap: wrap; }
+  .portfolio-page .profile-actions a, .portfolio-page #portfolio .portfolio-categories a,
+  .portfolio-page main button, .portfolio-page main summary,
+  .portfolio-page .experiment label[for],
+  .evidence-lab-page :is(button,summary) { min-height: 44px; box-sizing: border-box; }
+  .portfolio-page .experiment label[for] { display: inline-flex; align-items: center; }
+  .portfolio-page main summary, .evidence-lab-page summary { padding-block: 10px; }
+  .portfolio-page nav.links a, .portfolio-page .further .links a { display: inline-flex; align-items: center; min-height: 32px; }
+  .academic-cv-page .meta a { min-height: 28px; }
+}
+@media screen and (max-width: 350px) {
+  .portfolio-page .mast nav { grid-template-columns: 44px repeat(2,minmax(0,1fr)); }
+}
+@media print { body:is(.portfolio-page,.academic-cv-page,.evidence-lab-page) .skip { display:none; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}
